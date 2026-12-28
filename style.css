@@ -106,7 +106,7 @@ dialog::backdrop{background:rgba(35,16,74,.6)}
 .won{display:flex;gap:16px;align-items:center}.won .tile{width:64px;height:70px;font-size:40px;flex:none}
 .shake{animation:sh .35s}@keyframes sh{25%{transform:translateX(-9px)}50%{transform:translateX(8px)}75%{transform:translateX(-5px)}}
 .conf{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:9}.conf i{position:absolute;top:-20px;width:12px;height:18px;animation:fall 3.4s linear forwards}@keyframes fall{to{transform:translateY(108vh) rotate(760deg)}}
-body.pv{padding-bottom:84px}.pv dialog{position:fixed;top:10px;left:0;right:0;margin:0 auto;z-index:5;max-height:calc(100dvh - 100px);box-shadow:0 0 0 200vmax rgba(35,16,74,.6)}
+body.pv{padding-bottom:84px}.pv dialog{overflow:auto;overscroll-behavior:contain;position:fixed;top:10px;left:0;right:0;margin:0 auto;z-index:5;max-height:calc(100dvh - 100px);box-shadow:0 0 0 200vmax rgba(35,16,74,.6)}
 .pvbar{position:fixed;left:0;right:0;bottom:0;z-index:8;background:var(--ink);color:#fff;display:flex;gap:12px;align-items:center;justify-content:center;padding:12px 16px 16px}
 .pvbar b{font:400 20px var(--display)}.pvbar select{min-height:48px;min-width:0;width:320px;border-radius:12px;border:3px solid #fff;background:#fff;color:var(--ink);padding:4px 10px}.pvbar .btn{box-shadow:none}.pvbar .btn:disabled{opacity:.4;cursor:default}
 .tkey{background:#DDFBC9;border-radius:16px;padding:16px 20px}.tkey b{font:400 19px var(--display)}.tkey p{margin-bottom:10px}.tkey ol{margin:0;padding-left:24px}
