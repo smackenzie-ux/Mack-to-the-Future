@@ -4,14 +4,17 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 const MACK=['Nope! I can hear you guessing.','How dare you?','0 points. The lock and I both say no.','So close. Actually, I have no idea if that was close.','Not it. Touch grass and retry.','That’s what the last group said. They’re still in here.'];
 const YAY=['You cooked!','Locked in!','Ate and left no crumbs!','Main character energy!','You’re off the charts!','Okay, that was a good one.','I should have made these harder.'];
 const pick=a=>a[Math.floor(Math.random()*a.length)];
-let st=load(), timer;
+/* Teacher preview: opens only from the private link. It never touches a student's saved game. */
+const PV=(()=>{ const m=location.hash.match(/^#teacher=(\w+)$/); const key=m&&Safe.open('teacher',m[1],R.teacher); return key?{key,i:0}:null; })();
+let st=PV?null:load(), timer;
 function load(){ try{ return JSON.parse(localStorage.getItem(KEY)); }catch(e){ return null; } }
-function save(){ try{ localStorage.setItem(KEY,JSON.stringify(st)); }catch(e){} }
+function wipe(){ if(PV) return; try{ localStorage.removeItem(KEY); }catch(e){} }
+function save(){ if(PV) return; try{ localStorage.setItem(KEY,JSON.stringify(st)); }catch(e){} }
 const used=()=>Object.values(st.hints).reduce((a,b)=>a+b,0);
 const elapsed=()=>((st.end||Date.now())-st.t0)/1000+used()*R.hintCost;
 const wrongs=()=>Object.values(st.wrong).reduce((a,b)=>a+b,0);
 const placeDone=p=>p.locks.every(k=>st.solved[k]);
-const isOpen=i=>R.places.slice(0,i).every(placeDone);
+const isOpen=i=>!!PV||R.places.slice(0,i).every(placeDone);
 const Sound=(()=>{ let c,on=true; try{ on=localStorage.getItem('mack-sound')!=='off'; }catch(e){}
   const tone=(f,t,d,type,v)=>{ const o=c.createOscillator(),g=c.createGain(),n=c.currentTime+t; o.type=type; o.frequency.value=f; g.gain.setValueAtTime(.0001,n); g.gain.exponentialRampToValueAtTime(v,n+.015); g.gain.exponentialRampToValueAtTime(.0001,n+d); o.connect(g); g.connect(c.destination); o.start(n); o.stop(n+d+.05); };
   const tunes={ok:[[523,0],[659,.08],[784,.16],[1047,.24]],no:[[196,0],[165,.16]],door:[[392,0],[523,.12],[659,.24],[784,.36],[1047,.5]],win:[[523,0],[659,.12],[784,.24],[1047,.36],[784,.52],[1047,.64],[1319,.8]]};
@@ -26,7 +29,7 @@ function start(){
    <ul><li>Get through three places. Open every lock in one to reach the next.</li><li>Look at everything. Some clues are for a lock somewhere else, so keep scrap paper handy.</li><li>Each lock gives you a letter. The letters set the time machine.</li><li>Every hint costs ${R.hintCost} seconds.</li></ul>
    <form class="team"><label>Team name<input type="text" id="team" maxlength="28" autocomplete="off" placeholder="Pick something good"></label><label class="lim">Time limit<select id="mins">${[20,30,35,40].map(m=>`<option value="${m}" ${m===R.minutes?'selected':''}>${m} minutes</option>`).join('')}<option value="0">No limit</option></select></label><button class="btn big go">Start the clock</button></form></div>
    <div class="portrait"><img src="ms-mack.png" alt="Ms. Mack, smiling"><div class="sign">Advisory is forever</div></div></div>`;
-  app.querySelector('form').onsubmit=e=>{ e.preventDefault(); st={team:app.querySelector('#team').value.trim()||'The Escapees',mins:+app.querySelector('#mins').value,place:0,t0:Date.now(),solved:{},hints:{},wrong:{},draft:{}}; save(); Sound.play('door'); room(); scrollTo(0,0); };
+  app.querySelector('form').onsubmit=e=>{ e.preventDefault(); if(PV) return PV.show(1); st={team:app.querySelector('#team').value.trim()||'The Escapees',mins:+app.querySelector('#mins').value,place:0,t0:Date.now(),solved:{},hints:{},wrong:{},draft:{}}; save(); Sound.play('door'); room(); scrollTo(0,0); };
 }
 
 function room(line){
@@ -45,7 +48,7 @@ function room(line){
   const lab=app.querySelector('.door .lbl'); if(lab&&all) lab.textContent='OPEN';
   app.querySelectorAll('.lk').forEach(b=>b.onclick=()=>openLock(b.dataset.k));
   app.querySelector('[data-door]').onclick=()=>openLock('door');
-  const rs=app.querySelector('.rs'); rs.querySelector('button').onclick=()=>{ rs.innerHTML='This erases your progress. <button class="link" data-y>Yes, start over</button> <button class="link" data-n>Keep playing</button>'; rs.querySelector('[data-y]').onclick=()=>{ st=null; try{localStorage.removeItem(KEY);}catch(e){} start(); }; rs.querySelector('[data-n]').onclick=()=>room(); };
+  const rs=app.querySelector('.rs'); rs.querySelector('button').onclick=()=>{ rs.innerHTML='This erases your progress. <button class="link" data-y>Yes, start over</button> <button class="link" data-n>Keep playing</button>'; rs.querySelector('[data-y]').onclick=()=>{ st=null; wipe(); start(); }; rs.querySelector('[data-n]').onclick=()=>room(); };
   clearInterval(timer); tick(); timer=setInterval(tick,500);
 }
 function travel(i){ if(!isOpen(i)) return; st.place=i; save(); room(); scrollTo(0,0); }
@@ -73,16 +76,16 @@ const controls={
   order(el,L){ let a=st.draft[L.id]||L.start.slice(); el.innerHTML='<div class="rows"></div><div class="act"><button class="btn go" data-try>Check the order</button></div>'; const box=el.querySelector('.rows');
     const draw=(f)=>{ box.innerHTML=a.map((k,i)=>`<div class="row"><span>${esc(L.items[k])}</span><button class="mv" data-i="${i}" data-d="-1" aria-label="Move up: ${esc(L.items[k])}" ${i?'':'disabled'}>▲</button><button class="mv" data-i="${i}" data-d="1" aria-label="Move down: ${esc(L.items[k])}" ${i<a.length-1?'':'disabled'}>▼</button></div>`).join('');
       box.querySelectorAll('.mv').forEach(b=>b.onclick=()=>{ const i=+b.dataset.i,d=+b.dataset.d,j=i+d; [a[i],a[j]]=[a[j],a[i]]; st.draft[L.id]=a; save(); draw([j,d]); }); if(f){ const b=box.querySelector(`[data-i="${f[0]}"][data-d="${f[1]}"]`); (b.disabled?box.querySelector(`[data-i="${f[0]}"][data-d="${-f[1]}"]`):b).focus(); } }; draw(); return ()=>a.join(''); },
-  switches(el,L){ const a=st.draft[L.id]||L.items.map(()=>0); el.innerHTML=`<div class="rows">${L.items.map((t,i)=>`<div class="row"><span id="s${i}">${esc(t)}</span><button class="sw" role="switch" aria-checked="${!!a[i]}" aria-labelledby="s${i}">${a[i]?'ON':'OFF'}</button></div>`).join('')}</div><div class="act"><button class="btn go" data-try>Restore power</button></div>`;
+  switches(el,L){ const a=st.draft[L.id]||L.items.map(()=>0); el.innerHTML=`<div class="rows">${L.items.map((t,i)=>`<div class="row"><span id="s${i}">${esc(t)}</span><button class="sw" role="switch" aria-checked="${!!a[i]}" aria-labelledby="s${i}">${a[i]?'ON':'OFF'}</button></div>`).join('')}</div><div class="act"><button class="btn go" data-try>${esc(L.submit)}</button></div>`;
     el.querySelectorAll('.sw').forEach((b,i)=>b.onclick=()=>{ a[i]=a[i]?0:1; b.setAttribute('aria-checked',!!a[i]); b.textContent=a[i]?'ON':'OFF'; st.draft[L.id]=a; save(); }); return ()=>a.join(''); },
-  match(el,L){ const a=st.draft[L.id]||L.items.map(()=>''); el.innerHTML=`<div class="rows">${L.items.map((t,i)=>`<div class="row m"><span>${esc(t)}</span><select aria-label="Device for line ${i+1}"><option value="">Choose…</option>${L.choices.map((c,j)=>`<option value="${j}" ${String(a[i])===String(j)?'selected':''}>${c}</option>`).join('')}</select></div>`).join('')}</div><div class="act"><button class="btn go" data-try>Open the clasp</button></div>`;
+  match(el,L){ const a=st.draft[L.id]||L.items.map(()=>''); el.innerHTML=`<div class="rows">${L.items.map((t,i)=>`<div class="row m"><span>${esc(t)}</span><select aria-label="Answer for line ${i+1}"><option value="">Choose…</option>${L.choices.map((c,j)=>`<option value="${j}" ${String(a[i])===String(j)?'selected':''}>${c}</option>`).join('')}</select></div>`).join('')}</div><div class="act"><button class="btn go" data-try>${esc(L.submit)}</button></div>`;
     el.querySelectorAll('select').forEach((s,i)=>s.onchange=()=>{ a[i]=s.value; st.draft[L.id]=a; save(); }); return ()=>a.every(x=>x!=='')?a.join(''):''; }
 };
 
 function shell(title,color,body){
   dlg.style.setProperty('--c',color);
   dlg.innerHTML=`<div class="dh"><h2 id="dlg-title">${esc(title)}</h2><button class="x" aria-label="Close">✕</button></div><div class="db">${body}</div>`;
-  dlg.querySelector('.x').onclick=()=>dlg.close(); if(!dlg.open) dlg.showModal(); dlg.scrollTop=0;
+  dlg.querySelector('.x').onclick=()=>dlg.close(); if(!dlg.open){ if(PV) dlg.show(); else dlg.showModal(); } dlg.scrollTop=0;
 }
 dlg.addEventListener('click',e=>{ if(e.target===dlg) dlg.close(); });
 function wrong(fb,text,k){ if(k){ st.wrong[k]=(st.wrong[k]||0)+1; save(); } Sound.play('no'); fb.className='fb no'; fb.innerHTML=mack(text); fb.classList.remove('shake'); void fb.offsetWidth; fb.classList.add('shake'); fb.scrollIntoView({block:'nearest'}); }
@@ -90,7 +93,7 @@ function wrong(fb,text,k){ if(k){ st.wrong[k]=(st.wrong[k]||0)+1; save(); } Soun
 function openLock(k){
   if(k==='door') return openDoor(); if(k==='note') return shell(R.note.name,'#8A97B8',`<p>Under a banana peel, there’s a crumpled note in Ms. Mack’s handwriting.</p><div class="sticky">${R.note.lines.map((x,i)=>i?`<li>${esc(x)}</li>`:`<b>${esc(x)}</b>`).join('')}</div><p>You may want to write this down.</p>`);
   const L=R.locks.find(x=>x.id===k), s=st.solved[k];
-  if(s) return shell(L.name,L.color,`<div class="won"><span class="tile on">${s.key}</span><p>You opened this one. ${esc(s.why)}</p></div>`);
+  if(s&&!PV) return shell(L.name,L.color,`<div class="won"><span class="tile on">${s.key}</span><p>You opened this one. ${esc(s.why)}</p></div>`);
   shell(L.name,L.color,`<p>${esc(L.story)}</p><p class="task">${esc(L.task)}</p>${prop(L.prop)}<div class="ctl"></div><div class="fb" aria-live="polite"></div><div class="hints"></div>`);
   const ctl=dlg.querySelector('.ctl'), fb=dlg.querySelector('.fb'), read=controls[L.type](ctl,L);
   const go=()=>{ const v=read(); if(!v){ return wrong(fb,'You have to answer all of it. Nice try.'); }
@@ -100,7 +103,7 @@ function openLock(k){
     st.solved[k]=hit; delete st.draft[k]; save(); const line=pick(YAY), done=placeDone(R.places[st.place]); room(line); Sound.play(done?'door':'ok'); confetti(24);
     shell(L.name,'#5BD63A',`<div class="won"><span class="tile on">${hit.key}</span><p><b>Unlocked! You got the letter ${hit.key}.</b><br>${esc(hit.why)}</p></div>${mack(line)}<button class="btn go" data-back>${done?'See what opened':'Keep looking'}</button>`); const b=dlg.querySelector('[data-back]'); b.onclick=()=>dlg.close(); b.focus(); };
   ctl.querySelector('[data-try]').onclick=go; const i=ctl.querySelector('input'); if(i) i.onkeydown=e=>{ if(e.key==='Enter') go(); };
-  hints(k,L.hints);
+  if(PV) return teach(k,L); hints(k,L.hints);
 }
 function hints(k,list){
   const box=dlg.querySelector('.hints'), n=st.hints[k]||0;
@@ -111,8 +114,9 @@ function openDoor(){
   const P=R.places[st.place], left=P.locks.filter(k=>!st.solved[k]).length;
   if(left) return shell(P.next,'#FF7A1A',`${mack('Absolutely not.')}<p>It won’t open until every lock in here does. You have ${left} left.</p>`);
   if(st.place<R.places.length-1){ Sound.play('door'); return travel(st.place+1); }
-  const letters=R.locks.map(l=>st.solved[l.id].key).sort((a,b)=>'TINAOUDGRA'.indexOf(a)-'TINAOUDGRA'.indexOf(b));
-  shell(P.next,'#7A4DFF',`<p>The time machine hums. The screen says: <b>ENTER DESTINATION</b>.</p><p class="task">Use all ten letters to spell one word. It’s a day in your future, and even Ms. Mack can’t keep you after it.</p><div class="tray" style="margin-bottom:0">${letters.map(x=>`<span class="tile on">${x}</span>`).join('')}</div><div class="act"><input type="text" aria-label="Destination" placeholder="10 letters" autocomplete="off" spellcheck="false"><button class="btn go" data-try>Go to the future</button></div><div class="fb" aria-live="polite"></div>`);
+  const letters=R.locks.map(l=>st.solved[l.id].key).sort((a,b)=>'TYINAOUDGR'.indexOf(a)-'TYINAOUDGR'.indexOf(b));
+  shell(P.next,'#7A4DFF',`<p>The time machine hums. The screen says: <b>ENTER DESTINATION</b>.</p><p class="task">Use every letter once to spell two words. The first has ten letters and the second has three. It’s in your future, and even Ms. Mack can’t keep you once it comes.</p><div class="tray" style="margin-bottom:0">${letters.map(x=>`<span class="tile on">${x}</span>`).join('')}</div><div class="act"><input type="text" aria-label="Destination" placeholder="Two words" autocomplete="off" spellcheck="false"><button class="btn go" data-try>Go to the future</button></div><div class="fb" aria-live="polite"></div>`);
+  if(PV) dlg.querySelector('.db').insertAdjacentHTML('beforeend',`<div class="tkey"><b>Answer</b><p>${esc(PV.key.door)}</p></div>`);
   const i=dlg.querySelector('input'), fb=dlg.querySelector('.fb');
   i.oninput=()=>{ const left=i.value.toUpperCase().split(''); dlg.querySelectorAll('.tray .tile').forEach(t=>{ const p=left.indexOf(t.textContent); t.classList.toggle('used',p>=0); if(p>=0) left.splice(p,1); }); };
   const go=()=>{ if(!i.value.trim()) return; if(!Safe.open(R.final.id,i.value,R.final.sealed)) return wrong(fb,(st.wrong.door||0)<2?'The time machine burps and does nothing. Use every letter once.':'Fine, a clue. People wear square hats that day, and then they throw them.','door'); st.end=Date.now(); save(); dlg.close(); Sound.play('win'); end(true); scrollTo(0,0); };
@@ -121,9 +125,25 @@ function openDoor(){
 function end(party){
   clearInterval(timer); const left=st.mins*60-elapsed();
   app.innerHTML=`<div class="end"><img src="ms-mack.png" alt="Ms. Mack"><h1>You made it to the future!</h1><p>This certifies that</p><p class="d team-n">${esc(st.team)}</p><p>escaped advisory and landed safely at graduation. ${!st.mins?'':left>=0?`They had ${clock(left)} left. Ms. Mack says she let them win. She did not.`:`They were ${clock(left)} late. Ms. Mack held the time machine for them.`}</p><div class="stats"><div><b>${clock(elapsed())}</b>total time</div><div><b>${used()}</b>hint${used()===1?'':'s'}</div><div><b>${wrongs()}</b>wrong ${wrongs()===1?'try':'tries'}</div></div><p>${new Date(st.end).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})}. Show this screen to your teacher.</p><button class="btn alt">Play again</button></div>`;
-  app.querySelector('.btn').onclick=()=>{ st=null; try{localStorage.removeItem(KEY);}catch(e){} start(); };
+  app.querySelector('.btn').onclick=()=>{ st=null; wipe(); start(); };
   if(party) confetti(80);
 }
 function confetti(n){ const c=document.createElement('div'), cs=['#FF4F9A','#2BD4D9','#7A4DFF','#5BD63A','#FF7A1A']; c.className='conf'; c.innerHTML=Array.from({length:n},(_,i)=>`<i style="left:${Math.random()*100}%;background:${cs[i%5]};animation-delay:${Math.random()*(n>50?1.4:.4)}s"></i>`).join(''); (dlg.open?dlg:document.body).append(c); setTimeout(()=>c.remove(),5200); }
-if(st&&st.end) end(); else if(st&&st.t0) room('Back already? Good. The clock never stopped.'); else start();
+
+function teach(k,L){ const t=PV.key[k];
+  dlg.querySelector('.hints').innerHTML=`<div class="tkey"><b>Answer</b><p>${esc(t.a).replace(/\n/g,'<br>')}</p><b>Why</b><p>${esc(t.why)}</p><b>Letter</b><p>${t.key}</p><b>Hints students can buy</b><ol>${L.hints.map(h=>`<li>${esc(h)}</li>`).join('')}</ol></div>`; }
+function preview(){
+  const steps=[['Start screen']]; R.places.forEach((p,i)=>{ steps.push([p.name,i]); if(!i) steps.push([R.note.name,i,'note']); p.locks.forEach(k=>steps.push([R.locks.find(l=>l.id===k).name,i,k])); }); steps.push([R.places[R.places.length-1].next,R.places.length-1,'door'],['Ending']);
+  const bar=document.createElement('div'); bar.className='pvbar'; bar.innerHTML=`<b>Teacher preview</b><button class="btn alt" data-b>Back</button><select aria-label="Jump to a screen">${steps.map((x,i)=>`<option value="${i}">${i+1} of ${steps.length}: ${esc(x[0])}</option>`).join('')}</select><button class="btn go" data-n>Next</button>`;
+  document.body.append(bar); document.body.classList.add('pv');
+  const sel=bar.querySelector('select'), back=bar.querySelector('[data-b]'), next=bar.querySelector('[data-n]');
+  PV.show=i=>{ i=Math.max(0,Math.min(steps.length-1,i)); PV.i=i; sel.value=i; back.disabled=!i; next.disabled=i===steps.length-1; if(dlg.open) dlg.close(); scrollTo(0,0);
+    if(!i){ st=null; return start(); }
+    const done={}; steps.slice(0,i).forEach(x=>{ const t=x[2]&&PV.key[x[2]]; if(t&&t.key) done[x[2]]=t; });
+    st={team:'Teacher preview',mins:R.minutes,place:steps[i][1]||0,t0:Date.now(),solved:done,hints:{},wrong:{},draft:{}};
+    if(i===steps.length-1){ st.end=Date.now(); return end(true); }
+    room(); if(steps[i][2]) openLock(steps[i][2]); };
+  back.onclick=()=>PV.show(PV.i-1); next.onclick=()=>PV.show(PV.i+1); sel.onchange=()=>PV.show(+sel.value); PV.show(0);
+}
+if(PV) preview(); else if(st&&st.end) end(); else if(st&&st.t0) room('Back already? Good. The clock never stopped.'); else start();
 })();
