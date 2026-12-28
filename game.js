@@ -14,8 +14,8 @@ const mack=t=>`<div class="say"><img src="ms-mack.png" alt="Ms. Mack"><p>${esc(t
 
 function start(){
   clearInterval(timer);
-  app.innerHTML=`<div class="intro"><div class="copy"><h1>You Shall Not Pass <span>Ms. Mack’s Class</span></h1>
-   <p>Ms. Mack locked the classroom door, and nobody gets out until somebody opens it. She’s on her way back to check on you.</p>
+  app.innerHTML=`<div class="intro"><div class="copy"><h1>Mack to <span>the Future</span></h1>
+   <p>Ms. Mack locked the classroom door, and your future is on the other side of it. She’s on her way back to check on you.</p>
    <ul><li>Open ${R.locks.length} locks around the room, in any order. Each one gives you a letter.</li><li>Use the letters to work out the password for the door.</li><li>You have ${R.minutes} minutes. Every hint costs ${R.hintCost} seconds.</li></ul>
    <form class="team"><label>Team name<input type="text" id="team" maxlength="28" autocomplete="off" placeholder="Pick something good"></label><button class="btn big go">Start the clock</button></form></div>
    <div class="portrait"><img src="ms-mack.png" alt="Ms. Mack, smiling"><div class="sign">Nobody leaves my room</div></div></div>`;
@@ -104,7 +104,7 @@ function openDoor(){
 }
 function end(party){
   clearInterval(timer); const left=R.minutes*60-elapsed();
-  app.innerHTML=`<div class="end"><img src="ms-mack.png" alt="Ms. Mack"><h1>Fine. You shall pass!</h1><p class="d" style="font-size:28px">${esc(st.team)}</p><p>${left>=0?`You got out with ${clock(left)} left. Ms. Mack says she let you win. She did not.`:`You got out ${clock(left)} after time ran out. Ms. Mack held the door for you.`}</p><div class="stats"><div><b>${clock(elapsed())}</b>total time</div><div><b>${used()}</b>hint${used()===1?'':'s'}</div><div><b>${R.locks.length}</b>locks opened</div></div><p>Show this screen to your teacher.</p><button class="btn alt">Play again</button></div>`;
+  app.innerHTML=`<div class="end"><img src="ms-mack.png" alt="Ms. Mack"><h1>You made it to the future!</h1><p class="d" style="font-size:28px">${esc(st.team)}</p><p>${left>=0?`You got out with ${clock(left)} left. Ms. Mack says she let you win. She did not.`:`You got out ${clock(left)} after time ran out. Ms. Mack held the door for you.`}</p><div class="stats"><div><b>${clock(elapsed())}</b>total time</div><div><b>${used()}</b>hint${used()===1?'':'s'}</div><div><b>${R.locks.length}</b>locks opened</div></div><p>Show this screen to your teacher.</p><button class="btn alt">Play again</button></div>`;
   app.querySelector('.btn').onclick=()=>{ st=null; try{localStorage.removeItem(KEY);}catch(e){} start(); };
   if(party){ const c=document.createElement('div'); c.className='conf'; const cs=['#FF4F9A','#2BD4D9','#7A4DFF','#5BD63A','#FF7A1A']; c.innerHTML=Array.from({length:70},(_,i)=>`<i style="left:${Math.random()*100}%;background:${cs[i%5]};animation-delay:${Math.random()*1.4}s"></i>`).join(''); document.body.append(c); setTimeout(()=>c.remove(),5200); }
 }

@@ -1,4 +1,4 @@
-# You Shall Not Pass Ms. Mack’s Class
+# Mack to the Future
 
 A 30-minute digital escape room for 10th grade advisory. Teams open ten locks around Ms. Mack's classroom (pop culture, science, Algebra 1, English 10, U.S. government and world affairs), collect ten letters, and unscramble the password for the door.
 

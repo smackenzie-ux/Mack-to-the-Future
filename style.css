@@ -16,7 +16,7 @@ input[type=text]{min-height:48px;border:3px solid var(--ink);border-radius:14px;
 
 /* start and end */
 .intro{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:32px;align-items:center;min-height:calc(100vh - 64px)}
-.intro h1{font-size:clamp(44px,6.6vw,84px)}
+.intro h1{font-size:clamp(50px,8.4vw,104px)}
 .intro h1 span{display:block;color:#E0146B}
 .intro .copy>*+*{margin-top:18px}
 .intro ul{margin:0;padding-left:22px}.intro li+li{margin-top:6px}
