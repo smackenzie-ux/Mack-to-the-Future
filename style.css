@@ -38,6 +38,16 @@ input[type=text]{min-height:48px;border:3px solid var(--ink);border-radius:14px;
 .hall .door{position:absolute;right:0;top:6px;width:30px;height:42px;background:var(--orange);border:3px solid var(--ink);border-radius:5px 5px 0 0}
 .hint-n{white-space:nowrap}
 
+.snd{width:48px;height:48px;border:3px solid var(--ink);border-radius:14px;background:#fff;font-size:21px;cursor:pointer;flex:none;padding:0}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.places{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.places button{min-height:46px;border:3px solid var(--ink);border-radius:14px;background:#fff;font:400 18px/1.1 var(--display);cursor:pointer;padding:6px 8px}
+.places [aria-current]{background:var(--ink);color:#fff}.places button:disabled{background:#F2BE1A;cursor:default}
+.grp{display:flex;gap:8px;margin-right:14px}
+.locks.n4{grid-template-columns:repeat(4,minmax(0,1fr))}.locks.n3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.sticky{background:#FFE866;padding:18px 22px;transform:rotate(-1deg);max-width:460px;font-size:20px}.sticky b{font:400 23px var(--display)}.sticky li{margin:6px 0 0 20px}
+.lim{flex:0 1 150px!important}.lim select{min-height:48px;width:100%;border:3px solid var(--ink);border-radius:14px;background:#fff;padding:8px}
+.team-n{font-size:clamp(30px,5vw,46px);overflow-wrap:anywhere}
 .scene{border:4px solid var(--ink);border-radius:22px;overflow:hidden;background:var(--aqua)}
 .scene svg{display:block;width:100%;height:auto}
 .scene text{font-family:var(--display);font-size:20px;text-anchor:middle;fill:var(--ink);stroke:none}
@@ -96,6 +106,6 @@ dialog::backdrop{background:rgba(35,16,74,.6)}
 .won{display:flex;gap:16px;align-items:center}.won .tile{width:64px;height:70px;font-size:40px;flex:none}
 .shake{animation:sh .35s}@keyframes sh{25%{transform:translateX(-9px)}50%{transform:translateX(8px)}75%{transform:translateX(-5px)}}
 .conf{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:9}.conf i{position:absolute;top:-20px;width:12px;height:18px;animation:fall 3.4s linear forwards}@keyframes fall{to{transform:translateY(108vh) rotate(760deg)}}
-@media(max-width:900px){.locks{grid-template-columns:repeat(2,minmax(0,1fr))}.intro{grid-template-columns:1fr;gap:22px;min-height:0}.portrait{order:-1;aspect-ratio:auto;height:260px}.portrait img{width:215px;left:calc(50% - 107px);bottom:30px}}
-@media(max-width:560px){body{font-size:17px}main{padding:10px 12px 40px}.time{font-size:30px;min-width:80px}.bar{gap:12px}.hint-n{font-size:15px;white-space:normal;width:52px;line-height:1.2}.shelf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));row-gap:0;overflow:visible}.bk{border-bottom:3px solid var(--ink)}.els{grid-template-columns:repeat(3,minmax(0,1fr))}.slips{grid-template-columns:1fr}.db{padding:16px 14px 20px}.dh h2{font-size:25px}.row.m{flex-direction:column;align-items:stretch;gap:8px}.row select{width:100%}.tray .btn{margin-left:0;width:100%}.tile{width:40px;height:44px}}
+@media(max-width:900px){.locks.n4{grid-template-columns:repeat(2,minmax(0,1fr))}.locks{grid-template-columns:repeat(2,minmax(0,1fr))}.intro{grid-template-columns:1fr;gap:22px;min-height:0}.portrait{order:-1;aspect-ratio:auto;height:260px}.portrait img{width:215px;left:calc(50% - 107px);bottom:30px}}
+@media(max-width:560px){.places{gap:6px}.places button{font-size:15px}.locks.n3{grid-template-columns:1fr}.grp{margin-right:8px;gap:5px}.lim{flex:1 1 140px!important}.hall .door{display:none}body{font-size:17px}main{padding:10px 12px 40px}.time{font-size:30px;min-width:80px}.bar{gap:12px}.hint-n{font-size:15px;white-space:normal;width:52px;line-height:1.2}.shelf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));row-gap:0;overflow:visible}.bk{border-bottom:3px solid var(--ink)}.els{grid-template-columns:repeat(3,minmax(0,1fr))}.slips{grid-template-columns:1fr}.db{padding:16px 14px 20px}.dh h2{font-size:25px}.row.m{flex-direction:column;align-items:stretch;gap:8px}.row select{width:100%}.tray .btn{margin-left:0;width:100%}.tile{width:40px;height:44px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.conf{display:none}}
