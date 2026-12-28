@@ -1,7 +1,7 @@
 /* Small helpers that check answers without storing them as readable text.
    This stops casual peeking. It is not real security. */
 (function(g){
-  function norm(s){ return String(s).toUpperCase().replace(/[−–]/g,'-').replace(/[\s$,.\-]/g,''); }
+  function norm(s){ return String(s).toUpperCase().replace(/[−–]/g,'-').replace(/[\s$,.!\-]/g,''); }
   function hash(str,seed){
     let a=0xdeadbeef^seed, b=0x41c6ce57^seed;
     for(let i=0;i<str.length;i++){ const c=str.charCodeAt(i); a=Math.imul(a^c,2654435761); b=Math.imul(b^c,1597334677); }

@@ -1,8 +1,9 @@
 (function(){
-const R=window.ROOM, KEY='mack-to-the-future-v3', app=document.getElementById('app'), dlg=document.getElementById('dlg');
+const R=window.ROOM, KEY='mack-to-the-future-v4', app=document.getElementById('app'), dlg=document.getElementById('dlg');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const MACK=['Nope! I can hear you guessing.','How dare you?','0 points. The lock and I both say no.','So close. Actually, I have no idea if that was close.','Not it. Touch grass and retry.','That’s what the last group said. They’re still in here.'];
 const YAY=['You cooked!','Locked in!','Ate and left no crumbs!','Main character energy!','You’re off the charts!','Okay, that was a good one.','I should have made these harder.'];
+const letter=k=>k==='!'?'an exclamation point':'the letter '+k;
 const pick=a=>a[Math.floor(Math.random()*a.length)];
 /* Teacher preview: opens only from the private link. It never touches a student's saved game. */
 const PV=(()=>{ const m=location.hash.match(/^#teacher=(\w+)$/); const key=m&&Safe.open('teacher',m[1],R.teacher); return key?{key,i:0}:null; })();
@@ -39,7 +40,7 @@ function room(line){
    <div class="scene ${all?'ready':''}">${window.SCENES[P.id]}</div>
    ${mack(line||(solved?(last?'Step away from the time machine.':'Wait. You got all of those?'):P.say))}
    <div class="tray">${R.places.map(p=>`<span class="grp">${p.locks.map(k=>`<span class="tile ${st.solved[k]?'on':''}">${st.solved[k]?st.solved[k].key:'?'}</span>`).join('')}</span>`).join('')}<button class="btn ${all?'go':'alt'}" data-door>${all?(last?'Start the time machine':'Go to '+esc(R.places[st.place+1].name.replace(/^The /,'the '))):`${esc(P.next)}: ${n} of ${P.locks.length} locks`}</button></div>
-   <div class="locks n${here.length}">${here.map(l=>`<button class="lk ${st.solved[l.id]?'solved':''}" data-k="${l.id}" style="--c:${l.color}"><i></i><span><small>${esc(l.subject)}</small><b>${esc(l.name)}</b><em>${st.solved[l.id]?'Open: letter '+st.solved[l.id].key:'Locked'}</em></span></button>`).join('')}</div>
+   <div class="locks n${here.length}">${here.map(l=>`<button class="lk ${st.solved[l.id]?'solved':''}" data-k="${l.id}" style="--c:${l.color}"><i></i><span><small>${esc(l.subject)}</small><b>${esc(l.name)}</b><em>${st.solved[l.id]?'Open: '+(st.solved[l.id].key==='!'?'exclamation point':'letter '+st.solved[l.id].key):'Locked'}</em></span></button>`).join('')}</div>
    <div class="foot"><span>Team: <b>${esc(st.team)}</b></span><span class="rs"><button class="link">Start over</button></span></div>`;
   app.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>travel(+b.dataset.p));
   app.querySelector('.snd').onclick=e=>{ Sound.toggle(); const b=e.currentTarget; b.setAttribute('aria-pressed',Sound.on); b.firstChild.textContent=Sound.on?'🔊':'🔇'; };
@@ -104,7 +105,7 @@ function openLock(k){
       if(L.slots){ const c=[...v].filter((x,i)=>Safe.tag(L.id+i,x)===L.slots[i]).length; return wrong(fb,`${c} out of ${L.slots.length} right. ${c>=L.slots.length-2?'I’m getting nervous.':'I’m not worried at all.'}`,k); }
       return wrong(fb,pick(MACK),k); }
     st.solved[k]=hit; delete st.draft[k]; save(); const line=pick(YAY), done=placeDone(R.places[st.place]); room(line); Sound.play(done?'door':'ok'); confetti(24);
-    shell(L.name,'#5BD63A',`<div class="won"><span class="tile on">${hit.key}</span><p><b>Unlocked! You got the letter ${hit.key}.</b><br>${esc(hit.why)}</p></div>${mack(line)}<button class="btn go" data-back>${done?'See what opened':'Keep looking'}</button>`); const b=dlg.querySelector('[data-back]'); b.onclick=()=>dlg.close(); b.focus(); };
+    shell(L.name,'#5BD63A',`<div class="won"><span class="tile on">${hit.key}</span><p><b>Unlocked! You got ${letter(hit.key)}.</b><br>${esc(hit.why)}</p></div>${mack(line)}<button class="btn go" data-back>${done?'See what opened':'Keep looking'}</button>`); const b=dlg.querySelector('[data-back]'); b.onclick=()=>dlg.close(); b.focus(); };
   ctl.querySelector('[data-try]').onclick=go; const i=ctl.querySelector('input'); if(i) i.onkeydown=e=>{ if(e.key==='Enter') go(); };
   if(PV) return teach(k,L); hints(k,L.hints);
 }
@@ -117,8 +118,8 @@ function openDoor(){
   const P=R.places[st.place], left=P.locks.filter(k=>!st.solved[k]).length;
   if(left) return shell(P.next,'#FF7A1A',`${mack('Absolutely not.')}<p>It won’t open until every lock in here does. You have ${left} left.</p>`);
   if(st.place<R.places.length-1){ Sound.play('door'); return travel(st.place+1); }
-  const letters=R.locks.map(l=>st.solved[l.id].key).sort((a,b)=>'TYINAOUDGR'.indexOf(a)-'TYINAOUDGR'.indexOf(b));
-  shell(P.next,'#7A4DFF',`<p>The time machine hums. The screen says: <b>ENTER DESTINATION</b>.</p><p class="task">Use every letter once to spell two words. The first has ten letters and the second has three. It’s in your future, and even Ms. Mack can’t keep you once it comes.</p><div class="tray" style="margin-bottom:0">${letters.map(x=>`<span class="tile on">${x}</span>`).join('')}</div><div class="act"><input type="text" aria-label="Destination" placeholder="Two words" autocomplete="off" spellcheck="false"><button class="btn go" data-try>Go to the future</button></div><div class="fb" aria-live="polite"></div>`);
+  const letters=R.locks.map(l=>st.solved[l.id].key).sort((a,b)=>'TYINAOUDGR!'.indexOf(a)-'TYINAOUDGR!'.indexOf(b));
+  shell(P.next,'#7A4DFF',`<p>The time machine hums. The screen says: <b>ENTER DESTINATION</b>.</p><p class="task">Use every letter once to spell two words. The first has ten letters and the second has three. The exclamation point goes at the end. It’s in your future, and even Ms. Mack can’t keep you once it comes.</p><div class="tray" style="margin-bottom:0">${letters.map(x=>`<span class="tile on">${x}</span>`).join('')}</div><div class="act"><input type="text" aria-label="Destination" placeholder="Two words" autocomplete="off" spellcheck="false"><button class="btn go" data-try>Go to the future</button></div><div class="fb" aria-live="polite"></div>`);
   if(PV) dlg.querySelector('.db').insertAdjacentHTML('beforeend',`<div class="tkey"><b>Answer</b><p>${esc(PV.key.door)}</p></div>`);
   const i=dlg.querySelector('input'), fb=dlg.querySelector('.fb');
   i.oninput=()=>{ const left=i.value.toUpperCase().split(''); dlg.querySelectorAll('.tray .tile').forEach(t=>{ const p=left.indexOf(t.textContent); t.classList.toggle('used',p>=0); if(p>=0) left.splice(p,1); }); };
