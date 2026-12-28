@@ -33,11 +33,11 @@ function start(){
 }
 
 function room(line){
-  const P=R.places[st.place], here=P.locks.map(k=>R.locks.find(l=>l.id===k)), n=P.locks.filter(k=>st.solved[k]).length, all=placeDone(P), last=st.place===R.places.length-1;
+  const P=R.places[st.place], here=P.locks.map(k=>R.locks.find(l=>l.id===k)), n=P.locks.filter(k=>st.solved[k]).length, solved=placeDone(P), all=!!PV||solved, last=st.place===R.places.length-1;
   app.innerHTML=`<div class="bar"><div class="time" role="timer" aria-label="Time"></div><div class="hall" aria-hidden="true"><div class="fill"></div><div class="door"></div><img src="ms-mack.png" alt=""></div><div class="hint-n">${used()} hint${used()===1?'':'s'} used</div><button class="snd" aria-pressed="${Sound.on}">${Sound.on?'🔊':'🔇'}<span class="vh"> Sound</span></button></div>
    <nav class="places" aria-label="Places">${R.places.map((p,i)=>`<button ${isOpen(i)?'':'disabled'} ${i===st.place?'aria-current="true"':''} data-p="${i}">${isOpen(i)?esc(p.name):'🔒 ???'}</button>`).join('')}</nav>
    <div class="scene ${all?'ready':''}">${window.SCENES[P.id]}</div>
-   ${mack(line||(all?(last?'Step away from the time machine.':'Wait. You got all of those?'):P.say))}
+   ${mack(line||(solved?(last?'Step away from the time machine.':'Wait. You got all of those?'):P.say))}
    <div class="tray">${R.places.map(p=>`<span class="grp">${p.locks.map(k=>`<span class="tile ${st.solved[k]?'on':''}">${st.solved[k]?st.solved[k].key:'?'}</span>`).join('')}</span>`).join('')}<button class="btn ${all?'go':'alt'}" data-door>${all?(last?'Start the time machine':'Go to '+esc(R.places[st.place+1].name.replace(/^The /,'the '))):`${esc(P.next)}: ${n} of ${P.locks.length} locks`}</button></div>
    <div class="locks n${here.length}">${here.map(l=>`<button class="lk ${st.solved[l.id]?'solved':''}" data-k="${l.id}" style="--c:${l.color}"><i></i><span><small>${esc(l.subject)}</small><b>${esc(l.name)}</b><em>${st.solved[l.id]?'Open: letter '+st.solved[l.id].key:'Locked'}</em></span></button>`).join('')}</div>
    <div class="foot"><span>Team: <b>${esc(st.team)}</b></span><span class="rs"><button class="link">Start over</button></span></div>`;
@@ -51,7 +51,7 @@ function room(line){
   const rs=app.querySelector('.rs'); rs.querySelector('button').onclick=()=>{ rs.innerHTML='This erases your progress. <button class="link" data-y>Yes, start over</button> <button class="link" data-n>Keep playing</button>'; rs.querySelector('[data-y]').onclick=()=>{ st=null; wipe(); start(); }; rs.querySelector('[data-n]').onclick=()=>room(); };
   clearInterval(timer); tick(); timer=setInterval(tick,500);
 }
-function travel(i){ if(!isOpen(i)) return; st.place=i; save(); room(); scrollTo(0,0); }
+function travel(i){ if(PV) return PV.show(PV.steps.findIndex(x=>x[1]===i&&!x[2])); if(!isOpen(i)) return; st.place=i; save(); room(); scrollTo(0,0); }
 function tick(){
   const t=app.querySelector('.time'); if(!t) return; if(!st.mins){ t.textContent=clock(elapsed()); app.querySelector('.hall').style.visibility='hidden'; return; }
   const left=st.mins*60-elapsed();
@@ -91,6 +91,9 @@ dlg.addEventListener('click',e=>{ if(e.target===dlg) dlg.close(); });
 function wrong(fb,text,k){ if(k){ st.wrong[k]=(st.wrong[k]||0)+1; save(); } Sound.play('no'); fb.className='fb no'; fb.innerHTML=mack(text); fb.classList.remove('shake'); void fb.offsetWidth; fb.classList.add('shake'); fb.scrollIntoView({block:'nearest'}); }
 
 function openLock(k){
+  if(PV&&PV.steps[PV.i][2]!==k){ // in the preview, every click moves the preview along, and no door is locked
+    if(k==='door'&&st.place<R.places.length-1) return travel(st.place+1);
+    return PV.show(PV.steps.findIndex(x=>x[2]===k)); }
   if(k==='door') return openDoor(); if(k==='note') return shell(R.note.name,'#8A97B8',`<p>Under a banana peel, there’s a crumpled note in Ms. Mack’s handwriting.</p><div class="sticky">${R.note.lines.map((x,i)=>i?`<li>${esc(x)}</li>`:`<b>${esc(x)}</b>`).join('')}</div><p>You may want to write this down.</p>`);
   const L=R.locks.find(x=>x.id===k), s=st.solved[k];
   if(s&&!PV) return shell(L.name,L.color,`<div class="won"><span class="tile on">${s.key}</span><p>You opened this one. ${esc(s.why)}</p></div>`);
@@ -136,6 +139,7 @@ function preview(){
   const steps=[['Start screen']]; R.places.forEach((p,i)=>{ steps.push([p.name,i]); if(!i) steps.push([R.note.name,i,'note']); p.locks.forEach(k=>steps.push([R.locks.find(l=>l.id===k).name,i,k])); }); steps.push([R.places[R.places.length-1].next,R.places.length-1,'door'],['Ending']);
   const bar=document.createElement('div'); bar.className='pvbar'; bar.innerHTML=`<b>Teacher preview</b><button class="btn alt" data-b>Back</button><select aria-label="Jump to a screen">${steps.map((x,i)=>`<option value="${i}">${i+1} of ${steps.length}: ${esc(x[0])}</option>`).join('')}</select><button class="btn go" data-n>Next</button>`;
   document.body.append(bar); document.body.classList.add('pv');
+  PV.steps=steps;
   const sel=bar.querySelector('select'), back=bar.querySelector('[data-b]'), next=bar.querySelector('[data-n]');
   PV.show=i=>{ i=Math.max(0,Math.min(steps.length-1,i)); PV.i=i; sel.value=i; back.disabled=!i; next.disabled=i===steps.length-1; if(dlg.open) dlg.close(); scrollTo(0,0);
     if(!i){ st=null; return start(); }
