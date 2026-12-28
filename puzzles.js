@@ -2,7 +2,7 @@
 window.ROOM={
  "teacher": {
   "tag": "sr9aae1bkcthh",
-  "box": "e3.175h.10rq.1bnu.157m.4ga.2oq.smv.nn5.gd4.15k8.6ok.19r5.afc.dw7.zn4.he5.un0.t32.75l.4na.dil.ztl.zxf.gx0.9zp.10b8.fbg.6ni.8vi.180o.190d.dgk.t5f.wel.13c6.vvf.e4a.12jy.ifn.108g.11wt.2aq.jg0.yu9.2rx.ool.1c2k.8xk.26g.4gh.v22.18sb.bsj.q2p.2ap.acp.iri.2fk.iov.63b.lzc.ekk.xci.18jw.1416.14lz.a5a.g6e.124q.18id.gzw.15w2.rg.11m5.15bc.1blw.uf4.192x.a5s.qlz.tlx.ha0.cy3.pwe.aez.20n.hp0.pix.arm.44p.mhs.zuk.pl6.suo.sl6.tj4.vvr.1903.cu4.sos.rdn.xc7.1crb.dhr.a7i.d4u.u1u.zyl.u3s.wun.kc.pqq.bxd.17ca.ebt.66n.c9g.pgk.12kr.zsu.3rn.3t0.1bdr.ukd.is1.152.7p6.ulg.1130.rru.alx.c0w.8p7.1alg.voh.hu0.196z.qas.ze5.1cy3.12iu.4ea.6pj.kys.13o.wt1.rdr.p4s.1bah.3hf.1dy.1dn6.7a0.dc9.n1h.137h.zcu.2g1.166c.u6x.gvb.33x.bou.ids.j6i.13nb.5dk.i3v.l6u.3l8.iag.8jb.mly.14ss.9o8.7ke.829.10mk.29.17pc.188n.5xl.1a03.u3w.6v6.tw1.ire.165f.17wy.60d.vvk.n9o.kro.4pc.dzp.tsk.lhq.st4.xat.13t0.poo.b4.ar7.c7b.v23.nxa.frd.l7v.5v9.bng.45y.1402.31l.10fu.uhn.3as.8sn.10p0.5et.r9y.pjf.d0f.sjn.anh.1b1z.192g.69a.pf8.ye7.13mm.vo1.unb.s2y.eg6.11m5.vg5.fam.10ub.1p9.u5p.dx7.1816.700.xg6.1b9a.v1j.k0t.p0x.15va.wqt.ek3.10bh.gu3.13o8.5py.y2e.qu.cfo.e1q.mup.srg.w85.s2o.kk0.yxx.51s.6bt.137o.1b0.hx7.x4w.qgg.7a5.pn5.61u.12nv.u7z.x2f.hf6.15x0.qta.a2c.t7j.z06.toi.z24.75l.ss5.mo2.9hd.e2h.12ef.a5e.13wx.fq8.45e.eym.p4u.16if.sru.wqo.u6h.nls.wpg.1bft.1a79.493.im6.6ix.cpt.yna.tsq.8ne.y8t.4of.s8z.1120.d8w.ltq.e7h.a4o.13na.atg.jtt.40q.4aj.3ym.156e.15yq.p6a.6io.iqm.17xn.ejc.ksd.161e.dcr.i15.18xs.i87.1alo.oho.100m.sfo.ctf.pw7.1890.659.nxk.521.12vd.94t.163m.l2d.jvj.cdf.xme.1d09.bnp.b07.exh.ufw.i74.164w.17yq.2ya.ktd.13dx.2md.29c.m2.gc4.2re.1bpn.te5.100g.rc2.2dc.16a0.5oo.jfm.57n.wp1.wnj.16b1.co0.utp.1b4x.12vc.1d6x.z0e.m6v.k3.1c99.iul.19iq.gfv.1dux.vxl.zd7.l1k.ooh.nf6.axh.trv.r8v.116f.15bp.1e0z.sx3.v6b.ebj.bb4.11ob.11po.93s.wg9.t4w.1bqp.j8h.b4r.26l.peg.1576.nb5.bx0.4q8.xq6.113l.m1r.psn.j81.9tq.mpw.avj.15xd.utw.ejo.1e7y.uyl.rkp.5m3.ux3.vd5.143k.hxm.1bh1.pzi.68s.oeh.15yr.mey.18pe.hqs.1ath.19w4.5wz.jne.5nl.hj0.11yv.6y.11fo.14gt.xya.12vc.1b4h.12bm.z06.1b02.zcl.10mb.8e4.3gp.ogs.lrt.17mq.1atp.3q6.478.u53.1c26.1ech.1cis.2x2.4un.l3l.1ax5.17ir.1cm7.174j.z7j.utj.y3h.1e9y.1bdm.do5.271.g8c.g8s.76w.1e67.jgn.1bun.3v3.v8n.27g.t3l.15g3.csh.104s.57v.3rf.cqv.585.14vi.q3c.5c8.dbt.qt4.1bt.ouv.1xn.vou.19ql.1ef6.mne.igv.r39.rxd.1a42.180g.16a4.4l2.8p7.s58.62t.oum.10g9.xs4.113u.uc1.z3b.fjn.d00.obn.xha.1aqh.nsx.16pd.14aj.1457.o4j.4vz.bf2.n5j.13c6.y41.5w4.bua.1c3i.b7y.s2z.5pj.18er.rz0.15he.1d5q.3io.tpb.yc9.8zl.eey.157.kjt.kq.lo5.5vl.bhk.14df.8qa.ct2.14z7.6l.ved.10lj.v8a.nhh.dda.mug.bmw.jyj.aly.4oo.dwe.iqq.lei.8fh.a1m.14sc.g6h.10hp.1bl3.o9l.xzi.bg4.x8g.1uw.15ks.j6g.1bp5.3u9.15bo.152q.c6k.oj5.yl5.dvw.1tc.lfm.13vv.11ie.w17.17mr.14e4.1aqd.r9x.asr.yfw.18g2.13m2.1b5t.qqe.16rv.1cpe.l0w.1dhy.170x.1bgr.14wl.jk5.3zb.c24.ah8.fh8.teg.1105.1ap7.zwf.oyh.grx.i1i.5po.bqn.6um.114w.epq.mlu.5im.4ir.1cmk.11fz.f5v.c29.lk0.ay.18wh.125o.xfc.155q.z3r.1bbl.1974.1afo.161h.p0q.ie.pyt.12jj.lzr.18e1.19aj.lu.1hy.vo3.6de.ivw.chx.10ka.cba.31n.1bos.lcb.1sp.lt8.108c.g24.evs.bnk.b1.15hr.157h.upm.237.pjg.2yi.18l.170s.gwq.1949.y5q.w9d.d57.1aww.zks.syk.9b6.yud.sj3.15ii.fh7.13xs.ird.139c.dgz.13w9.kgs.qme.l06.own.1b4s.10i7.is2.1doz.19n4.35m.8aw.1e5j.ydr.k6m.1cjs.m5w.smn.1dwo.e8j.fdh.5g.672.16q.sf6.83n.3j5.fem.sz1.18jb.11xk.10jl.rpw.v2u.11g9.pyh.1id.esy.lii.gke.1aqs.bap.955.17qg.1sx.17gw.v44.176e.16nv.1xt.18mc.e86.koi.e90.18ca.197s.sb3.qun.fbv.1dvf.1eei.dh3.jwv.1p8.1d1k.5ed.zun.8gj.6ul.188x.13ml.fr.lw4.13yr.uv3.150s.2n8.1det.11op.rc5.y94.ihm.a8g.9dv.tzx.13t7.myu.rrg.s9m.16m7.nz9.vtn.yuj.13mp.ml.epk.86p.kbg.7ex.qsf.l5w.dz4.ygs.116m.1d0m.egx.jju.1c5l.xpd.9bg.tmt.qvg.190p.8lm.mrd.drv.1b7h.10j3.jwl.lub.rbt.aj9.xag.78t.uom.1cf.yh9.pd6.upm.xgz.bs1.1dqx.1ah1.19li.yuv.v6v.7vh.10av.14yp.uhj.s9u.a3k.ox8.18wb.16dt.12vz.14kh.gdw.1e50.p0w.7d.830.17no.q5q.qy5.4u5.1755.4e7.a6x.ath.13nb.t6d.15ou.cr1.vge.htj.19b4.9ma.s7t.rp6.eww.e01.6eo.17wh.1bdd.k8h.1nh.8ur.1btq.kt5.vo0.11ly.kvf.6uc.qzo.3yg.cg1.rwg.ihd.72v.3b8.iuy.925.ue6.efs.yua.9hs.ykr.nv6.17qx.ih4.183i.isv.3lf.lx0.19w.wn0.1asj.udn.17q3.igr.ebx.15x6.95f.plx.1a3l.a8v.k6u.u62.483.13ew.hgx.11d.wtl.zt8.dj.1dc0.gt9.p4i.h9e.zcn.bwp.1bwb.17jh.17ku.wbs.10mn.zvk.dzv.199.7bd.825.hbb.j8n.lrj.wyt.198q.1a4o.qbe.3j0.ufk.jsw.d5x.9ro.buv.13jm.16pf.su1.jve.16ox.lpw.qix.k20.sag.nrk.9h.2gs.xb4.12gc.xvd.111g.amj.rj5.12qj.3vm.g7z.8a8.99v.4vk.dja.12hz.q73.164q.xto.6og.p00.1drm.fvp.xfz.ocu.goa.14an.13ki.ui.5jb.18rg.yv9.w5u.oji.lrg.tjm.nmj.gz8.w3f.8zf.v5a.gpm.63o.11y5.p7y.b3q.3es.bf0.dww.12md.12ql.19m4.axy.29k.t9u.7kb.1cz2.ys5.19e1.8w7.rls.188j.1atn.a25.mog.1cqg.1e2c.11fc.wfl.dgf.gew.1dqu.1ar8.12ge.ogy.5tg.rr8.g4h.l4w.7hv.135w.984.17l.38j.qhe.ovl.12to.1v2.ttt.1e6j.dvk.so9.2d4.9p.1735.kzx.16ls.4v1.1a98.kuy.w7q.xst.1cqa.10u3.v99.rww.mux.1ct1.opz.d4d.wci.50m.lvs.6j7.lor.dfr.m1t.2n1.1338.16gv.naj.fys.mln.wx8.ajl.lpk.129i.15ed.16d5.171w.138z.kk4.17he.b45.lex.apv.fnr.opu.28m.16t7.7ho.e3p.12wj.19wi.ne8.aj4.r1q.2lm.b70.159n.2ac.hpe.5k1.nu8.1efd.10x0.7zt.13uv.onu.7k3.vss.l2i.o7m.13v0.eiu.iz4.12qy.ub.a8f.1bpj.o6y.152.vbk.v7l.kwt.j6l.92h.mhg.akt.1bdz.du5.47l.1bfq.3du.5o5.1v1.13k3.c2w.19vb.13b8.3ga.bim.gpm.22g.cs3.1awb.13kp.60l.csr.fh4.gnd.xya.co.z5y.7tu.uc.18wg.aou.13sq.o9d.b61.rsc.1b4t.1mi.1deo.1cwg.lnh.s4u.1bgl.1d4c.f3g.pwz.qgp.18vs.1d.4nn.uag.181u.19s4.5bj.1708.t4k.ujk.uuh.lqq.5kw.n2b.i8y.413.1tf.11w6.12qj.49u.17nx.3f0.vd7.8uv.135a.102v.71u.14qp.lkh.chr.17q6.m5d.d71.10fe.7p3.rfm.12ki.sl2.132i.elj.3yt.14vp.12gd.k7y.232.1b1w.4j0.10kn.10nz.20t.1ei8.esa.12fy.8r0.14wi.19rv.38x.qzb.bvi.xup.fum.lli.174f.8z6.1b22.3z3.32y.1e2l.kf0.1ef2.15q3.17lw.52u.xl0.6y6.vgk.13o1.hra.6yb.cyy.ldo.2iq.1dwf.18h6.10jn.3kw.qc1.15ba.18jn.2aq.5vo.hyb.pn1.11r2.30x.if.zxp.26k.18n0.aht.9uf.8df.vjy.ike.dwc.12uf.1bqz.fu9.17g3.11fa.17qw.10ia.vjn.506.nb2.y5z.1sx.152.bmr.14mo.4pe.tey.wtr.1dhm.qhe.jle.zff.181c.2o0.lh.mug.y7h.raz.c5w.ly8.yvv.b1k.ekb.10ds.1bnt.fag.mk0.xl3.1dcc.7vr.alt.wei.84h.19sf.wpv.4sr.ne9.pcz.15dv.103a.h7b.s7l.oik.t7q.10jg.z8z.1djx.gu1.wtf.y9n.sp9.hsa.161g.mut.13o.2ms.1406.1dh.107e.i43.bcw.pe2.z0p.bzf.g2m.if.17b4.sfa.ejq.19lw.nj3.11hc.1973.1rb.4k3.zbk.192c.16sj.erk.b1v.195g.gqg.asf.600.ces.3xj.qn0.1axm.hxd.2qs.gmx.xrv.6vw.11es.49a.obo.b3r.2n9.145k.9vy.6c7.1rh.1buc.1b33.iih.190w.ksk.6fy.zm5.zo5.18y6.1c85.100u.1dnn.1dc9.8vy.19o1.156w.a7s.109r.6kn.u1k.1db1.53h.t7e.15jv.6jy.1dvk.5tx.1dmv.lhq.q2.171i.upw.uw8.zoc.r57.16sg.1og.ayt.11gd.ubx.n1v.ouk.9om.wfv.n40.mzt.rlk.k1k.59g.q4o.3p3.ygp.uwn.au0.q6i.xzh.f0t.zhi.sbh.197h.5c5.jww.oq5.umy.jaj.d1p.2od.ygf.cim.6hl.8fr.kiz.jpg.n4.lb2.jsi.f69.gal.qwc.1ac5.vvs.ao.13nk.8fx.4yu.17di.iun.15v9.m59.1jg.coa.12yt.16t8.91p.1c8p.xki.9wk.ejz.pk3.sr.arb.13g.opj.192b.6kh.lx8.t7l.1byu.9om.q8r.shy.sgm.ujg.rop.1cpy.jok.h3h.kv0.17cj.16wl.130s.cij.r35.pyr.axb.tz.170f.dr7.w7t.zs7.12l1.uqo.4d4.fom.17r0.10zg.axs.pbg.thg.aw7.l8x.14av.1s.13c6.ybj.1o3.k6y.582.yf5.7uv.oub.d6l.u66.vuf.yvk.1buj.ly.kt6.1c9g.gu5.1rn.k23.dfa.f2l.kg8.1by7.lo1.ocq.1d15.k5u.763.y3x.t0t.1046.fnz.ph6.13l2.hch.vk2.69y.1vt.qx0.1bmt.qgw.jb5.1080.14nb.m1a.ks7.170r.10lv.jgv.7nn.nsm.syu.1be5.io9.1an.7f.zem.h81.18c8.nfj.xui.ml4.bzz.3de.rhy.fq6.6r4.lfc.u49.7j7.hn7.ug8.pyc.319.1cyh.fj.13rx.7uw.cuf.8kb.c0j.ofv.trj.1bqc.1bt1.12mw.121z.fyj.9t4.br5.5ki.7mk.12xz.lji.76.eni.h6r.tvu.uqj.12ik.110p.2b8.hz9.kvw.144t.12ml.13rr.bhx.9nj.2ry.x07.8u0.7ob.1ehq.vf7.y1z.hff.n6r.104a.vvn.ihg.9c.mdr.wu3.1boo.xn6.174s.sif.nxg.bzv.cuv.14jo.173o.wps.d81.rrp.15s1.89e.14cj.jno.1a3z.d71.15w7.vyi.85j.16f9.txi.vdi.zlx.n6y.2dh.82.ndp.emp.eq4.xi5.igf.1a5p.8i9.xcj.15a9.osd.r8o.o4j.fsv.y6e.15pt.164p.17wf.nq0.17ky.bcs.1bae.za6.kz9.7c1.1ak3.1dy9.9bi.myl.ayz.ffx.1e0o.cb0.396.8sg.1cc0.1c50.bgj.i7k.19fa.lc5.15cx.ril.fvm.9h0.fa.wqj.1c4t.1chh.if8.5u5.aau.8us.6l6.o2q.130u.t9b.thh.134w.jt0.7g7.pbs.2uw.7tm.lve.9h6.17pu.4bo.al6.2si.pf.13av.ds5.uia.2jq.687.i0v.fra.1aob.f06.2ea.cjv.82t.6ux.10w9.voi.60t.l89.c1w.eu0.6ky.vv5.8aa.x0.6z3.1auc.1ed.1b66.1byj.1dor.1u9.lxt.j3e.dku.116e.14nb.hsg.4bt.13kk.fnd.eke.wuf.6af.10ju.tvk.177o.14zi.uxj.eai.1cmk.y3u.psy.syj.1bik.i0f.ry6.1648.236.cer.41s.kzk.oju.12c8.fnr.r6o.ccu.8og.6yz.aq.q6i.x6l.y3a.m6l.1f5.1dhl.1dm8.12db.134w.5nr.ctx.imy.plh.e3g.2t5.18cs.1a5l.15cx.ef7.2nb.3v9.dnk.19o0.185j.9ng.p50.rst.6js.lfp.1488.155c.1e1x.4gn.4d9.mq4.zss.w1i.cov.h16.10u9.12q7.im3.uwx.qzk.i8q.1mq.ey1.p9.1a3j.gl8.5hr.sqd.10ki.1b3a.hlz.vk4.hrv.xn4.6x7.5js.142t.1691.onr.lxd.1c1i.1gw.1boj.yv9.j9c.1r2.4zm.kvb.c2l.k7x.bxe.1e6c.lf3.xjj.79q.1dzv.y98.15x2.dqn.cpw.11ww.efh.144f.10zb.g6z.12mk.15ol.1aij.5gl.58z.1a1k.iyx.vsw.wr7.5xl.pof.21c.imt.dub.15v.nad.h7x.q5i.13gq.xj5.47h.mbz.1c6f.7v0.134g.aw7.ce5.9c7.18fm.305.l5g.1eii.1cyp.z4.n44.15cs.17fe.18v2.12yk.1dvh.1bk6.14pn.11ns.kxi.gns.2ja.1318.1ehh.aaj.zn5.17ed.vvc.eg7.m5u.ymn.104c.32v.pua.zrn.678.13rn.nr3.pzi.hgt.73x.xbw.10pk.o7a.exg.6ry.emo.12v0.d5e.6yz.jq.enb.hlc.68p.p04.19bf.137w.1ci8.jq6.1371.19cs.c67.666.1bj7.ckc.8se.15aa.17qc.qz4.rr9.ob3.151u.nma.14pd.1094.ip3.em0.6rl.14hp.8u0.12sj.9m3.6n4.euy.e0d.l45.16ti.10i1.ouw.lbq.1dp3.rdb.vee.jzz.k1o.f2t.1aev.1c2x.14jr.10f4.nhs.823.2s8.o2g.s37.rfr.1by3.c2e.b4d.11x5.14f5.106.19tl.12ff.2g5.8t2.zhp.dz6.kgj.bl4.4wm.12qe.13t2.zhw.2ie.12cw.809.rji.10mi.o9n.oca.xcs.v3d.c8p.sp4.1ctc.16vh.1eeg.e6u.hgo.1ca6.5j4.11nr.puv.aho.179s.xek.15e.qlr.fru.rns.16ju.95q.1d3.1bv1.1don.d6m.lrz.4c7.1bpl.u4q.1e69.cl2.x36.td4.dt6.rwm.u6d.18ja.zvz.7rp.118v.rdk.95z.18c0.7l6.164y.3t2.vpa.1bnu.15a6.jkv.nk3.11ba.tbz.iyt.zc7.mv7.q08.a6f.1dqp.w6j.en9.1dhk.11wx.exd.9sh.c00.o72.11rq.19d1.14y.5xb.p84.5ud.sb0.m3t.kus.15t7.mz0.jfe.1c4d.flu.1an8.1da2.pi6.kia.19vy.1bok.llm.10v0.vz6.egk.thk.iti.d8n.qlk.1bnn.kny.19rh.shk.9xv.j56.ngy.tp0.wio.11pt.ndg.k4j.pjk.wxe.130e.1d0v.8lz.q68.6jj.347.1e2r.n4e.d9s.59h.mzn.t6.17w3.qyz.19mv.yuu.1483.tty.ho.eue.2or.w7u.rrl.o06.wxf.3rh.n2u.mmc.146u.zu7.8iv.hki.4se.kjq.13eo.zk.bwc.13c2.ir6.16a0.jn1.zs6.1cxx.xz5.4xl.hnn.1efb.uy4.l39.c30.9da.66m.mvm.s22.1a9c.15hg.uz4.f1u.18bv.lil.16fq.wk5.h9q.syq.4sm.jl1.1b1u.p12.cxm.tf9.19v3.15aq.isn.9bm.11lj.wqp.sc8.rsb.krx.nsq.125v.67y.abh.14r4.u50.18n1.9cp.ftz.lxn.2gg.1chl.adt.14hv.sms.1qb.1632.a44.10tw.11mq.qbp.osx.twl.10rl.m8n.oc9.pc4.4ec.15wf.nr5.l6l.x12.xxc.c9i.xa1.19h6.q7.1dvz.1376.ed4.737.1du4.w9t.ggg.u66.mql.bun.oye.1d4t.s53.tff.1dpm.1e2z.13sd.vy5.ybj.o4i.5y9.1d2r.1b1u.wcj.wu7.fqv.1aq0.i58.140c.50z.4gw.qie.xoh.12sr.1d69.1c9h.vvb.14bz.tsw.s2o.1ot.t0a.16po.gcf.1anj.xjx.7dy.ckl.l3m.13m0.ynq.159k.9fr.795.fr.dwv.421.lse.7lw.7d2.egn.73.67j.3ss.9uo.dem.r9a.zwt.zww.d5u.v12.bkw.rwc.jqc.u9q.1dg0.zgn.xj8.xih.b6p.ehl.6e4.iqq.hx0.1dgn.11ll.mut.1akv.11at.ah9.1366.1dxh.308.ty0.19ew.pjl.tyx.12eh.nir.11nf.18f4.ewb.upi.109o.1s8.c3f.y71.15us.o2h.toh.hp2.16ka.g1l.10z.13fz.16t1.392.kqd.wkt.1cgt.3pn.16rs.s14.mjy.s8c.763.ana.9zj.k10.r77.8b3.13m6.15p7.70l.wxg.uvk.19ss.cyj.184l.4ye.17sw.bjm.1aur.t75.6ub.mu9.b37.92a.r0q.11pp.z5r.19ae.18il.vov.11rx.z30.eu0.1cg1.yv.1clf.f16.iig.hpa.al.4sj.6w7.52m.1ar0.xu9.18pa.lcz.gia.407.qem.xzj.8n8.gvg.ozj.ahh.vi1.1awm.150j.145h.zy7.8nt.214.qrp.vxp.lca.kg5.2l.12lc.wco.mwe.h2g.ffs.dee.qeo.r0a.11iw.10c0.qhe.uuq.91a.iyw.gy7.11ep.7r9.19av.hh.q6p.5sv.i2a.xsx.tcf.f5v.32q.1ea1.cjf.h12.5x2.ijq.458.9vi.9yo.pmt.g60.3qw.12cr.mwz.8x.12bh.19ao.j2j.gz4.1b65.12nk.ay1.rn0.auz.12u7.17ya.16pm.yu1.smh.91u.mc9.j2j.5ka.qih.whm.1aqb.zk9.ygr.hoh.70l.csf.1cfp.o6g.dnv.196e.c2z.zjp.lhl.man.ay8.gql.ifw.kay.ehi.f42.usz.6qj.3g2.10m5.844.b4p.9sf.1bhw.up6.s5i.10wy.vr6.bx8.11tm.8y4.zre.172u.14a2.mka.13e5.w41.ny2.pmq.a8b.13zs.cbg"
+  "box": "e3.175h.10rq.1bnu.157m.4ga.2oq.smv.nn5.gd4.15k8.6ok.19r5.afc.dw7.zn4.he5.un0.t32.75l.4na.dil.ztl.zxf.gx0.9zp.10b8.fbg.6ni.8vi.180o.190d.dgk.t5f.wel.13c6.vvf.e4a.12jy.ifn.108g.11wt.2aq.jg0.yu9.2rx.ool.1c2k.8xk.26g.4gh.v22.18sb.bsj.q2p.2ap.acp.iri.2fk.iov.63b.lzc.ekk.xci.18jw.1416.14lz.a5a.g6e.124q.18id.gzw.15w2.rg.11m5.15bc.1blw.uf4.192x.a5s.qlz.tlx.ha0.cy3.pwe.aez.20n.hp0.pix.arm.44p.mhs.zuk.pl6.suo.sl6.tj4.vvr.1903.cu4.sos.rdn.xc7.1crb.dhr.a7i.d4u.u1u.zyl.u3s.wun.kc.pqq.bxd.17ca.ebt.66n.c9g.pgk.12kr.zsu.3rn.3t0.1bdr.ukd.is1.152.7p6.ulg.1130.rru.alx.c0w.8p7.1alg.von.hu7.1978.qcw.zdx.1cyn.12l0.4ef.6pf.l13.13v.wt7.rdo.p4n.1baw.3hq.1dz.1dkx.7aj.dc1.n3l.1377.zai.2fx.1668.u4g.gvc.33x.bp9.if7.j7h.13og.5dq.i3v.l5e.3m0.ian.8j4.mm3.14sg.9mt.7kj.806.10kx.29.17q8.188n.5xl.1a03.u3s.6v7.twa.irh.165r.17uu.5yx.vu2.n9w.ktz.4nz.dzu.tsl.lgc.sr0.xam.13t7.poo.ck.arh.c7f.v23.nyl.frd.l5w.5wh.bn7.45w.140l.314.10dw.ufw.3ci.8ua.10o2.5en.rad.pkq.d0t.sjo.alm.1b3w.192g.69k.pfh.ydq.13nu.vny.un7.s4j.efs.11kf.vgf.faf.10um.1oo.u7c.dx8.17z9.6zj.xfq.1b9b.v3h.jyq.ozp.15v2.wqh.ejg.109n.gvo.13mi.5mq.y2g.r3.cfx.e1r.muo.stc.w7s.s4j.klz.yw3.52o.3c.1382.1b0.hwa.x4w.qgo.7a0.plg.610.12ns.u7j.x2e.hgh.15yu.qsf.a1y.t78.z09.tp4.yyo.74q.sth.mmw.9jn.e1p.12c7.a5q.13wg.fsi.46s.eya.p4m.16i3.stg.wp5.u7p.nly.wre.1bgb.1a7d.493.im6.6l9.cod.ynr.tsl.8nx.y8t.4q2.s8y.111t.dat.ls2.e7v.a5c.13ni.asd.js6.3ya.4ab.3yg.1545.15z0.p3k.6jl.ipw.17xg.ejc.krf.161r.dck.occ.18yi.i69.1al6.ofn.100b.sfc.cte.py1.18ac.66g.ny1.53e.12tc.94q.165m.l2g.jww.cdg.xlv.1d00.bnx.b1u.ex0.ufl.i74.164m.17yn.2ym.krx.13dg.2ki.28d.nn.gc8.2pf.1bqe.tcc.100a.rcb.2dd.16bt.5nj.jfw.58f.wp9.wln.16bg.cob.uv7.1b6u.12tn.1d82.z1w.m5a.k1.1ca3.iv1.19iw.gho.1dt2.vza.zfw.l39.omz.nf4.axi.trv.r8z.116d.15c9.1dzo.swq.v60.ebi.bbl.11q2.11pg.93u.wgd.t4z.1bs2.j8x.b47.272.pfn.1597.ndk.bwn.4qb.xpg.112n.m1p.pua.j6l.9ux.mse.ax2.15xu.uu2.eju.1e8h.uxe.rkq.5kp.uyq.vby.1467.hvs.1bfg.pzi.696.oe8.15ya.mcu.18q3.hrk.1aw0.19uu.5v1.jlm.5pz.hk1.120u.6y.11is.14ew.xwh.12tx.1b4t.12eb.yzj.1axs.zbp.10ma.8cd.3i7.oer.ltp.17l5.1atw.3px.47s.u4l.1c1l.1ebc.1ckm.2y4.4vq.l26.1ayc.17h2.1cmn.1744.z7h.uvc.y4h.1eae.1bc2.dq1.28v.gag.g7v.773.1e66.jil.1bu5.3xw.vb1.29k.t1t.15ei.cts.104i.56h.3th.csz.57o.14t9.q4h.5eg.d90.qv3.1dm.osg.1vs.vn1.19qn.1efk.mow.igt.r3z.rxo.1a3k.17yb.16co.4mx.8p0.s2z.63a.osp.10gj.xsk.1132.udy.z53.flf.d02.ob5.xek.1apt.nub.16pm.149r.1454.o68.4x8.bff.n5h.13c5.y5y.5u7.bs4.1c2h.b6j.s2g.5q3.18d0.rzq.15ia.1d3k.3j9.tpb.ycr.91t.een.159.klj.jh.loe.5vu.bjd.14df.8q1.cr7.14wi.6q.vef.10lo.11m5.nhe.dev.mtt.bmu.k0p.alq.4oj.dwe.iqe.ldy.8fn.a06.14rq.g5c.10h7.1bjn.o92.xz8.bg4.qwo.1v2.15ig.j7g.1bna.3tx.15bo.152n.c6k.oib.yla.dw3.1sp.lfm.13v2.11h1.w17.17nd.14dy.1asb.rax.asx.yfb.18gv.13m2.1b5t.qqd.16rk.1cpe.l0l.1dho.1717.1bfi.14wt.jk8.41h.c23.ahc.ffd.tcc.110x.1ap5.zw5.own.gpw.i1q.5nn.bqo.6w1.1152.epf.mk7.5h6.4j1.1cmc.11g3.f4g.c40.lkg.da.18w1.125g.xfg.153g.z3h.1bc3.195q.146d.162f.p15.i3.pwt.12iq.lzl.18e7.12yg.lu.1je.vm8.6de.iw1.ci1.10k8.cb4.31t.1bof.lcb.86c.lsj.108k.g0q.ev7.bnq.b2.1bw1.1blf.upm.231.pjk.2w8.19h.16yt.gwm.194r.y3r.w96.d59.1ax0.zm6.syk.9d5.yuf.sj6.15i3.lrg.13wo.io9.13a0.dgs.13u3.kho.qkj.l04.owu.1b6a.10gr.isy.1doj.19pa.35j.8aw.1e5w.ydq.k7m.1ck1.m52.slt.1dx0.e9v.fb5.6g.672.18v.sea.84e.3he.fdj.syy.18hl.11y2.10jv.rpw.v0l.11i3.pyz.1j3.eso.lh5.gin.1ari.bao.94x.17op.1sq.17gm.v43.1787.16nj.1w4.18mb.e8t.kol.eba.18cd.1967.s9c.qt5.fdc.1dvj.1ef1.dj0.jvc.1r3.1d2d.5ci.zsn.8gh.6v0.1898.13lx.gx.luj.13wj.utk.1505.2nf.1del.11nf.ra8.y6z.iin.a9c.9f3.10a2.1a75.mxh.rt6.s9w.16le.nz8.vsz.ysv.13ox.lr.epq.86q.k9l.7f4.qs1.l67.dy6.ygs.116m.1d18.eh1.jhv.1c6e.xrn.9be.tn9.qvj.190z.8nt.mt7.dqv.1b5s.10hk.jx0.ltw.rby.ah1.xd5.78u.uoh.1a8.yik.pd8.upr.xf5.bss.1dox.1agx.19js.yu6.v54.7w4.10bg.14x3.ufq.ymv.a4f.ox8.18wr.16ff.12u2.14j1.ge0.1e3h.iqc.7f.81j.17pk.q4z.qy7.4rp.1737.4dp.a8h.auv.13np.t7k.15r0.cu7.vfj.htf.19b5.9nr.s5z.rpl.eyg.e0l.6ev.17x7.150t.k8g.1la.8tg.1bum.kt4.vof.11lv.kxl.6vd.r1t.3zg.ci1.rwy.ijc.73i.39d.it0.925.udv.efj.yua.9i6.yl1.nvj.17qp.ihh.183i.itb.3mo.lul.18q.wop.1asl.ue4.17o2.ig2.edf.15yz.960.pmm.1a45.a8t.k6j.u5y.46v.13ep.hh6.zp.wuc.ztj.dc.1dcb.gsx.p5l.nio.zcj.bwr.1bvs.17ja.17mf.wc1.10mf.zxe.kbq.16x.7bp.81s.hbf.j79.ls4.wyb.198s.1a4q.qcp.3jg.uhh.jtl.d5v.9ri.bwr.13j3.16qu.stg.juv.16p6.lph.qjj.k20.sau.nq2.75.2em.xdo.12g2.xt0.113d.akn.rjw.12se.3uu.g7t.8aj.99w.4vy.djd.12hx.q9j.164w.xvb.6ot.ip7.1dq3.fvr.xeg.oax.gmw.1499.13ka.sz.5j8.18rg.yxi.w6l.oj6.lrr.tk9.nm8.gxg.w39.8xb.v4m.gpm.63l.11xy.p9q.b3q.3f4.bff.dwr.12ma.12q5.19ly.aw8.28n.t9k.7ip.1cx8.yu1.19d7.8we.rlx.1868.1aw9.a2n.moh.1cqg.1e21.11e3.wfn.dhm.gg5.1dqy.1aro.12fu.ohl.5t0.rrs.g3z.l5b.7fu.1343.99x.191.38x.qhr.ovo.12tr.1v4.ttt.1e7k.dw6.soj.2bi.8x.172q.kzy.16n7.4w4.1aar.kvf.w7p.xtv.1csb.10tl.v8n.rx7.mw9.1csp.oq2.d4q.wci.508.lw2.6jd.los.dfk.m3x.2mp.131m.16gr.nb1.fyx.mlj.wxg.aim.lmo.129i.15fk.16bi.171e.138p.kjz.17jj.b2o.lcw.aow.fm9.ops.26f.16t7.7hq.e1f.12uw.19uu.nea.aj4.r1h.2lj.b7d.15a5.2aj.hpe.5kf.nu3.1efd.10wm.7z8.13tm.om2.7kf.vpy.l1l.o7z.13v1.eko.j1u.12ql.v3.a8k.1bps.o4l.13d.vce.v8o.kwt.j7x.90v.mhk.anj.1bde.du0.45k.1bew.3eg.5nt.1sz.13l5.c1v.19v4.13di.3ds.bia.gru.224.cs3.1awc.13ip.60a.cst.ffj.glq.xwx.dk.z60.7u3.u8.18wq.aou.13sq.o98.b69.rs9.1b4q.1ls.1dg2.1cyk.lp2.s4s.1bgn.1d35.f3l.pws.qgi.18vi.1j.4nj.u8a.1840.19sq.5a7.1721.t20.ulx.uw7.ls7.5jx.n2v.i9n.41c.1ve.11un.12rk.4bv.17pu.3dj.vcd.8un.134w.103o.73b.14p1.lm2.ciy.17nw.m7u.d66.10e4.7n0.rdx.12ir.smv.133p.em2.3yq.14ty.12hv.k8l.23e.1b1o.4je.10md.10nz.218.1ejm.err.12fz.8r0.14w9.19th.37i.r14.bvt.xv2.fu6.lj8.1750.8yq.1b1j.40t.343.1dz6.kcp.1ee6.15pn.17mg.54l.xm6.6zx.vf7.13op.hpj.70c.d12.lfj.2hc.1dz2.18gk.10k1.3ln.qce.15bl.18lq.8m3.5w6.hwt.pln.11qj.2zm.i3.zxz.285.18ml.aik.9u2.8dj.vjy.ikf.dvz.12wu.1brt.fwe.17ge.11fd.17qq.10ik.vk5.4zo.n8r.y5x.1ss.153.bmp.14m8.4pa.tdk.wvd.1dhi.qh6.jlg.zf9.17zn.2qa.nk.mwp.y94.rcb.c7o.lyp.yvq.azq.ekb.10fx.1bnt.f95.mlz.xmh.1dbf.7tf.amy.wf2.85s.19s1.wq5.4ri.nea.pdr.15g8.1032.h73.s76.olb.t7o.10h0.z78.1djf.gu4.wtl.y9h.spj.hsq.1606.mwg.13q.2mu.140e.1dh.107r.i45.bep.pe2.yyo.c1r.g09.im.17by.sfq.ekk.19kd.nkf.11fv.1972.1rt.4lm.zbs.1942.16ua.eqj.b0a.196v.gqp.atp.5yu.cd6.3y2.qm8.1awz.hvx.2p5.goj.xrd.6tv.11d3.4bg.od3.b2i.2nc.145f.9w2.6bt.1q1.1bw3.1b0g.ihv.1915.krj.6hc.zn2.zps.18yj.1c8e.zyk.1dmw.1dc4.8vy.19py.158h.a6i.10bb.6jc.u2z.1dcw.535.t51.15hm.6jk.1dxu.5u0.1dmu.li7.q6.1727.urn.uu8.zph.r5f.16t6.1og.b1a.11gd.ueo.n2s.ouu.9q2.wf0.n5p.mzv.rmj.jys.5bp.q5t.3og.ydy.uuc.ary.q7r.y18.f2h.zjf.sas.1975.5ce.jvf.os6.umw.ja6.d1p.2oj.yg7.cim.6h0.8fv.khq.jpo.lq.l8z.jub.f44.g8d.qw0.1add.vv2.aw.13o7.8hi.4zb.17de.isq.15vh.m6k.1ht.cq7.12x1.16t8.92z.1c8a.xkt.9yi.ek3.pk5.sj.ard.16g.oqo.193s.6iu.lww.t51.1byj.9pu.q6z.sg0.sg2.uiy.rqk.1crk.jr0.h5h.kwg.17c9.16wt.130q.cgn.r35.pwo.avi.sw.16zo.dtc.w7m.zu8.12ll.ut0.4ez.fom.17q3.1116.awr.pbw.tfl.ay3.l92.14d1.d.13bn.yd9.1mg.k5w.56m.yey.7v6.ou9.d6b.u7y.vvr.yxj.1bt8.lz.kqw.1c9l.gvw.1qq.k4l.dd3.f3o.kg3.1bx8.lpw.ocm.1d2u.k5n.76e.y47.t0v.101w.fo9.pf0.13lc.hcg.vin.6ac.1w5.qx4.1bmu.qit.jba.106g.14ne.m2p.ksd.170g.10jl.jh8.7nr.nsi.t11.1bc2.iog.1c7.7f.zdy.h9w.18ah.nfd.xuf.mjh.bz8.3f7.rhl.fpv.6rf.lfi.u3w.7l3.hla.ufv.pwq.31k.1cxx.h6.13rr.7t9.cua.8ic.c0h.i4n.trh.1bs1.1bt9.12o6.123y.fz1.9t5.btf.5km.7nw.12y9.ljx.76.ep1.h7x.ttw.urc.12il.10yo.2bb.hzp.kx4.144j.12mh.13pe.bjr.9n3.2ty.x1y.8sb.7nc.1eis.vh5.y0p.hh8.n71.102n.vw2.ij7.7f.mcf.wsm.1bnd.xn4.1736.si6.nx7.bzh.cwo.14ik.175j.wow.d5v.rrk.15sb.87b.14b7.jpl.1a3z.d6y.15y0.vyy.85j.16ff.ty0.vdj.zmb.n4z.2dk.9z.nbq.enp.eq4.xhl.igj.1a63.8ik.xa8.15dn.op9.r6u.o3k.fr2.y6a.15q7.164y.17vz.nq0.17mu.bb3.1ba9.z9h.l0n.7c3.1ak8.1dyu.9b6.n0c.b0q.fg7.1e0l.c97.38o.8sz.1cdg.1c4i.bh5.i9d.19eu.lcf.15bc.ri8.fvt.9h1.fo.wrz.1c6k.1cfs.ifl.5uh.aba.8sr.6jg.nzm.1321.tax.tfk.134p.jtq.7i0.pag.2u1.7u0.lwt.9fs.17pk.4bc.al3.2t0.re.139h.dqv.uhz.2jp.685.i0r.frv.1aob.f00.2f2.clu.83i.6wk.10uz.vp0.60q.l82.c1w.euh.6m2.vwb.1w3.xq.6x7.1aun.1g4.1b6j.1byk.1dog.1sv.lxz.j3j.dm0.116a.14nu.huh.4bv.13kj.fn7.ek2.wso.6a3.10ka.tvm.177p.14xc.uza.e8d.1cmd.y3q.pux.syh.1bk3.i0o.ry5.1648.24g.ccm.443.l07.oi4.12e1.flw.r90.ceg.8o4.6x1.d0.q8f.x6n.y54.m59.1f9.1di1.1dm6.12et.1372.5np.csi.il5.pne.e1h.2u8.18ee.1a7w.15cx.ehe.2lc.3v8.dnm.19o7.185h.9m4.p56.rsh.6lu.lhu.14al.153d.1e29.4g1.4db.mqz.zs2.w18.coa.h2d.10u9.12sd.inj.uys.r1z.i6g.1qe.exx.pq.1a1c.giq.5gb.soe.10n2.1b1v.hmd.vii.hrr.xlh.6xe.5l6.1418.167q.ong.lxr.1c2p.1g6.1bog.yx3.j9x.1qa.4xz.kx0.c1z.k7h.bxf.1e6q.ldd.xjj.7am.1e1i.y7s.15vo.dqb.co5.11wa.eh1.144f.10xt.g5a.12ob.15p0.1aht.5h3.5aj.1a1k.iyp.vtp.wpj.5y5.pma.1zj.ikm.dul.14e.nai.ha0.q4c.13fb.xhr.48f.mbx.1c69.7ve.136m.awt.cdq.9ao.18fy.31j.l7h.1eig.1cxn.x7.n62.15as.17fc.18ur.12yg.1dv4.1bk8.14ox.11q2.kw7.glw.2hp.132j.1eh7.aal.znf.17ef.vsz.ei3.m50.ykg.103y.32x.psu.zti.65c.13rz.nst.pzh.hha.73a.xbe.10nf.o96.ezd.6q3.eop.12v0.d4z.6za.ik.enm.hkx.6a1.p27.199o.139n.1cjo.jqn.1351.19cs.c7l.65x.1bj6.cm0.8s4.15au.17qc.qz1.rry.ocq.151f.nol.14r4.10b5.ir7.ejq.6rx.14hi.8vt.12rg.9od.6n4.ewk.dyx.l2r.16s0.10gd.ot3.la6.1dpb.rdb.ved.jzz.jzx.f0q.1acn.1c1n.14i0.10fc.ng5.80c.2tc.o20.s53.rfl.1bxp.c3p.b2f.vki.14gx.108.19rs.12fy.2eg.8uy.zhq.dz6.khs.blm.4uz.12s9.13tb.zhy.2i8.12ev.82l.rhl.10ko.o9n.oc8.xd8.v1c.c6n.sp1.1cu7.16va.1eek.e69.hfq.1c82.5jc.11pu.put.ai5.17br.xg4.137.qns.fpc.rpw.16id.93p.1bc.1bta.1dp4.d6a.lrd.4aj.1bsf.u6e.1e93.cl6.x3i.tdu.dt0.rxa.u6x.18h2.zxz.7q0.119w.rde.955.18c2.7ju.1658.3sh.vo6.1bnu.1581.jlk.niy.118r.t9k.iyp.zct.mvj.q1n.a6y.1dqs.w6f.ep5.1din.11vs.ex9.9u3.byf.o4w.11sg.19ct.15d.5x2.p7v.5wd.s9o.m2c.kw3.15ut.mx5.jdg.1c3y.fns.1ap9.1da0.pir.khx.19w2.1bmw.lj7.10wm.vwm.eh0.tfl.is2.d9b.qlo.1bnz.kp4.19tq.sj9.9yo.j3j.nfb.tmq.wko.11nk.nbr.k35.phk.wze.12zv.1d2i.8mo.q71.6jd.34t.1e33.n4c.dbt.58o.mzn.t6.17w3.qyz.19mv.ysp.1483.twf.fw.ew2.2q3.w92.rtf.o0w.wxd.3t4.n0u.moc.146y.zst.8iv.hke.4rn.klr.13gy.11v.bva.13dv.ipn.16at.jl0.zsa.1cwx.y17.4vq.hn7.1edq.v0f.l3t.c2t.9d7.66t.mth.s22.1a99.15j7.uyu.f1g.189v.liw.16fu.wid.ha4.t0h.4r3.jl1.1b3y.p2l.cwy.tdo.19vh.15aq.isn.9d7.11l9.wpe.sbz.rs6.krx.ns2.125l.65z.ad0.14p7.u71.18ki.9aa.fus.lxv.2gu.1cen.af8.14jr.skv.1p2.1658.a5r.10rb.11p2.qa6.ou2.tx2.10ro.maa.ob0.pad.4fr.15x3.nqd.l6d.x1b.xy3.c9i.xa1.19gd.pt.1dvz.137b.eer.71o.1duz.w78.ggw.u7q.mry.bub.oxc.1d42.s5b.tf7.1dpy.1e54.13qc.vxr.yc7.o5n.5z9.1d05.1b3f.wat.wvh.fpi.1aq6.i4x.1421.511.4h2.qk2.xqo.12r0.1d5s.1c7w.vt8.14ca.ttn.s3c.1ot.szg.16rh.gdp.1apr.xi0.7cp.cml.l34.13mc.yn5.15a4.9ft.7a2.en.dtz.423.lqz.7od.7bw.eim.71.67m.3ui.9ve.dct.r8s.zux.zwy.d87.v2q.blf.rw3.jqa.u9b.1de3.zi8.xja.xj8.b7q.eie.6c9.ipb.hwu.1dgz.11ll.mtj.1akh.11az.aiz.136k.1dy6.2zu.ty0.19ew.phk.tyg.12co.nkj.11oz.18df.eus.unv.10b8.1sw.c31.y85.15t1.o0g.tmx.hoz.16kd.g0m.10p.13hw.16uw.377.kpi.wis.1cen.3ny.16tm.s1r.mjm.s8b.768.alh.a0t.k1h.r78.8ap.13mc.15pe.72j.wz7.uu3.19qm.czi.184v.4zu.17r9.bht.1aua.t6y.6wf.mth.b2q.92h.qz4.11nr.z3m.19be.18ht.vp0.11tr.z45.ewm.1cen.wx.1cnc.f2s.ih6.hoj.an.4t4.6wo.54b.1aps.xui.18ne.ld9.gjl.41h.qe8.xzd.8n8.gtv.oxj.aio.vg0.1aw0.150x.145p.zxf.8m6.1zu.qu3.vze.lci.kg9.1s.12jr.wbg.muw.h1h.fhn.dcm.qeq.r09.11it.10cb.qjh.uwr.90y.j1j.gyf.11dl.7pi.19a8.hd.q6p.5sf.i0r.xsz.tdx.f6l.342.1eaj.chi.h2a.5vh.ij9.44b.9uc.9xh.po4.g43.3p7.12ef.mys.78.12b0.198r.j41.gxj.1b75.12pc.awa.rky.auh.12vv.180r.16r5.ys1.skk.92h.mbv.j4l.5m3.qhv.whp.1aqj.zm4.yev.hpm.728.cu0.1cfq.o6t.do0.196a.c50.zi5.li9.mad.ayj.gpv.ifo.k94.efl.f7c.uqs.6qc.3ed.10ka.83z.b2u.9u0.1bgr.usl.s7q.10vn.vrk.buv.11tq.8xz.zrw.172s.147r.mlr.13c1.w5y.nzg.pmo.a8b.13zi.cas.5x2.ltx.12ig.7q9.1aro.10dj.usn.gxy.p96.13sd.74.cg3.fz.ttz.lv8.14ap.w6l.r3r.149n.21v.1dwe.izr.147l.ehl.sm9.1dt2.zgs.oef.9s.1ach.zq0.7pe.1b5l.18m1.5y4.ib7.cms.q1l.rm8.14z6.u83.r1e.eki.12of.1ai6.7ys.lam.33g.1745.9d7.qn1.1c1u.w3a.7b2.1dtk.hmw.nj8.g8k.k2w.10pw.udk.ez4.qu.1lu.1549.9be.irh.v8v.fpm.ybw.zti.me7.16jn.11c6.1475.8i0.10da.tmo.1bpn.xy0.ioa.6bc.c21.903.t4l.el3.k16.1b50.ch6.13gg.hmu.rlu.b3p.m3z.kq0.fc.3pk.jq9.1bnx.m0g.1903.2b8.ot0.21q.13g9.15lt.1496.12as.113.10mz.1cav.i0k.uh4.y6k.zwb.1290.mpf.oxl.1e64.adi.qeg.y86.117x.nwb.1aho.190k.4pn.1apr.k2.kmz.bh8.106d.1ed6.vdm.jhp.noo.12ak.irh.13ou.108s.3o9.1c14.s0r.1749.74o.15nu.1du2.yc4.eq6.ju4.vbh.myr.au7.uac.jc.n49.1ecq.va7.14l2.pbk.zv3.fy5.k5d.18pp.n8l.hzf.ilf.1932.kaq.vke.125t.tdl.fpx.7s3.7pd.sbm.uys.rn4.2m8.ykj.fj8.h32.1aw7.ori.uyv.uow.18tn.195c.mht.110f.10mp.n5e.p4c.176b.148q.sjv.4kw.rap.wx5.bed.oiu.ab9.14rc.k00.g6b.i2a.pq5.7ab.1b7m.6ad.vc9.4mb.16p8.pmr.w79.1bm3.vwm.kfo.edn.zki.311.ii1.17vq.1db9.gm2.t34.xq2.14gf.rwz.s9a.xf0.plm.3z1.jke.10wm.k6s.6z7.i2d.wdp.ur3.128i.18re.11tc.z2o.1d72.1a52.15k5.pyc.11ys.1b8f.yu.16sj.36r.j4x.bvh.1b6t.b3a.kyi.1qo.9w4.ih4.emz.r10.12s5.22s.jeg.ee6.17sj.wv5.8wf.5n2.oc2.17zg.pcy"
  },
  "minutes": 35,
  "hintCost": 30,
@@ -38,7 +38,7 @@ window.ROOM={
    "locks": [
     "snacks",
     "numbers",
-    "civics",
+    "leaders",
     "globe"
    ],
    "say": "You were never supposed to see this. Do not touch the time machine.",
@@ -103,51 +103,51 @@ window.ROOM={
   },
   {
    "id": "tv",
-   "subject": "Pop culture",
-   "name": "Scrambled TV",
+   "subject": "Dubai and the UAE",
+   "name": "Dubai through time",
    "spot": "the TV",
    "color": "#7A4DFF",
    "type": "order",
-   "story": "The TV won’t show the way out until its timeline is back in order. Time machines are picky about this too.",
-   "task": "Put these in order, oldest at the top.",
+   "story": "The TV is playing a history of Dubai, but the scenes are out of order. Time machines are picky about that.",
+   "task": "Put the scenes in order, oldest at the top.",
    "items": {
-    "K": "KPop Demon Hunters lands on Netflix",
-    "I": "Instagram launches",
-    "W": "The men’s World Cup is hosted by the U.S., Canada and Mexico",
-    "F": "Fortnite Battle Royale comes out",
-    "S": "Taylor Swift releases the album 1989 for the first time",
-    "E": "Taylor Swift’s Eras Tour begins"
+    "K": "The Burj Khalifa opens as the tallest building in the world",
+    "F": "The Museum of the Future opens",
+    "O": "Oil is discovered off the coast of Dubai",
+    "M": "The driverless Dubai Metro carries its first passengers",
+    "U": "The emirates join together to form the UAE",
+    "B": "The sail-shaped Burj Al Arab opens"
    },
    "start": [
     "K",
     "F",
-    "W",
-    "I",
-    "E",
-    "S"
+    "O",
+    "M",
+    "U",
+    "B"
    ],
    "hints": [
-    "Start with the ends. The app is the oldest, from 2010. The World Cup is the newest, from 2026.",
-    "Fortnite took over in 2017. The album 1989 came out before that, and the Eras Tour came after."
+    "Start with the ends. Oil came first, in the 1960s. The Museum of the Future is the newest, from 2022.",
+    "The UAE celebrates its birthday on December 2, and it began in 1971. The Metro opened on 09/09/09, a few months before the Burj Khalifa."
    ],
    "sealed": [
     {
-     "tag": "2b6ach1im4n1z",
-     "box": "pbs.cqh.4jz.1c3h.4ii.gxg.jk9.4tz.cp1.163v.ryn.19t4.dh6.hoq.psx.1b0.h0t.rxi.17v5.15nx.1a6r.sme.181z.o92.1592.8kw.14u3.zq2.1d0y.191c.rii.1bus.5s6.v6o.19d4.l80.156d.qbh.vtw.1b24.5ug.tjl.vfr.mie.17ob.1477.17ro.23a.4jx.mf8.44o.3z6.15ku.je7.jqu.1bzt.x91.a9e.83a.1dne.1dju.ywk.1c3l.ncb.o1m.von.aml.3c7.1a52.5f9.gbl.hqt.8of.okh.dgf.xus.6e4.471.gdv.15fu.17ga.13b4.t9p.19bz.11vg.3cc.pf8.lm9.24t.12v1.ejx.a0j.hep.dx1.r45.eet.122m.1bac.lad.97s.6dx.xpe.jaw.paa.16v4.7wk.142h.ihy.12i9.vtg.atq.1axa.5wf.11so.wqc.l77.ij2.ike.15ow.qgc.epo.6jc.tnx.15y0.lx9.11t9.zr5.15a8.yql.1du7.8p0.17ia.1d0l.u2c.yxw"
+     "tag": "1p8nuuwut09ks",
+     "box": "10g7.n1q.tdl.13aw.5u6.rqw.18zq.flo.16ct.o02.37a.hd7.u9v.qkc.b4d.ofj.wt5.syc.fc2.ut2.1lb.34l.zq.pfs.erk.17tt.1bco.16ha.68g.10bt.9cl.ywr.dqm.99q.4c2.juk.uwr.vol.w9u.12qo.zmh.19ys.fnf.1a83.1ay7.bwx.9av.7ev.11mm.inf.1e9r.a2.fla.n77.19ll.l9c.108f.i7u.cp9.kek.16k4.13t7.sr9.1auf.16o.sxj.by8.kdv.e7b.lye.446.vpj.p48.14kf.ya9.1b0x.u75.vzm.ujt.148.y28.w81.zpj.64m.c59.2j5.hiz.z5u.hz.15va.3yb.6wr.1aca.pqe.bxf.e3.nxg.suq.10e3.l5q.15r.60r.uh9.13s4.vyi.q96.vvc.wq2.qu8.i35.hmr.1btt.gcn.tg8.9pv.nam.1b1c.18yt.lkr.9q3.uon.nqk.184x.ds1.gis.18p3"
     }
    ],
    "slots": [
-    "11du5xf9kb9va",
-    "ucsanklqmomb",
-    "1jvksv51clvcyz",
-    "s6qjt08445b1",
+    "1svbqn942f00j",
+    "iz6ftl1khjt6p",
+    "1777upn1p749sv",
+    "1sk47p110t15nf",
     "wfke0911k62z9",
-    "eltgf9767npi"
+    "1ihebg61bzjslt"
    ]
   },
   {
    "id": "news",
-   "subject": "Pop culture and news",
+   "subject": "World events",
    "name": "Real or fake?",
    "spot": "the newspaper",
    "color": "#E5383B",
@@ -157,22 +157,22 @@ window.ROOM={
    "task": "Turn ON every headline that really happened in 2026. Leave the fakes OFF.",
    "items": [
     "Spain beats Argentina to win the men’s World Cup",
-    "Congress lowers the voting age to 16",
+    "Venice replaces its gondolas with robot dolphins",
     "Astronauts fly around the Moon for the first time in more than 50 years",
     "“Maxxing” is Dictionary.com’s word of the year",
-    "Bad Bunny pulls out of the Super Bowl halftime show",
+    "Australia bans homework for everyone under 16",
     "KPop Demon Hunters wins the Oscar for best animated feature",
-    "Canada hosts the 2026 Winter Olympics",
-    "Knicks lose the NBA Finals, extending their title drought"
+    "Iceland elects a puffin as president",
+    "The UAE’s first passenger train runs between Abu Dhabi and Fujairah"
    ],
    "hints": [
-    "Exactly four are real. The 2026 Winter Olympics were in the country that’s shaped like a boot.",
-    "New York had a very loud June. Bad Bunny did show up. And you still have to be 18 to vote in a presidential election."
+    "Exactly five are real. Three are too good to be true.",
+    "Etihad Rail is real, and so was the Moon trip. Australia did set an age limit of 16, but it was for social media. Sorry."
    ],
    "sealed": [
     {
-     "tag": "174mq1y189hhzx",
-     "box": "rhl.jig.196v.r69.lsi.qy0.shh.mnu.ne6.jvk.12rp.h08.xja.4gr.ad9.1c5k.ur.7ff.xui.8nd.9c4.4k4.suv.qlv.kq5.1ejh.1hf.13sh.19eq.ly1.x3t.17gs.sp2.5hn.13bt.j7u.13he.121h.tcm.9fn.ojf.17jb.wqw.189d.13ga.e6y.1iw.gy9.cg0.u9e.16i5.z3p.1dxb.135c.1b0u.26j.fdt.jc7.1b55.pmj.bdt.1du.1ckn.yns.ojw.ugi.1dk7.tj8.cx8.l1.1bmh.e1u.kza.13hu.6vw.n5j.rqr.xqp.1dfp.4md.2zx.iy1.bs2.l0h.18bx.urv.vb4.150c.id7.1aw.1779.cvw.eq9.tzy.19wm.hrb.ff9.sgb.9bg.igw.qy1.140g.unr.eeh.1du5.shv.197x.hx5.wqb.55m.1cn4.15dj.hnc.1ab8.12aq.18fp.12u2.6nk.137i.ioe.2su.v4y.n1s.zzs.qg7.8fd.146t.1b58.pzn.mwl.txo.luz.1z8.y4z.bnw.pwq.11ny.fgo.84w.620.15gw.zm6.13lc.18st.19sr.4mb.at5.12xz.pd4.inc.17gj.h0g.p7b.16ir.13zc.o86.fzw.50v.1640.1asg.s4.1c6q.19di.11k0.1cfz.ozu.50r.1a9o.et7.z2j.11c2.m9.19d8.nq6.y75.15cr.1dw3.klv.1189.17ad.14dg.15ly.f90.jwq.68v.lpp.lbc.gwu.1b0.14lp.b53.o0x.106y.lie.j2u.zlb.113v.151f.76u.gq8.pd0.f1h.613.53v.15xq.1bg6.6el.5ua.i3.q0e.156c.lzp.avf.shs"
+     "tag": "1bvo1lr1hek738",
+     "box": "b45.i39.15i7.yz1.yq4.9x1.rld.6k5.kai.u76.188o.2u5.cjk.13jb.1q3.5qk.2xa.14f.vds.sly.w8p.1bf4.1bqa.5nq.11kx.15h4.g3a.11u0.ubl.6mk.8dq.137u.11fx.172y.orf.2io.1707.2is.18qi.vsx.1ca9.szz.xjo.b4f.npz.19cw.c3y.kam.o2g.5uu.u28.xpf.8a5.160t.4nx.mmw.uih.17ob.14vd.3t.nhv.bgk.nbp.52i.7cx.fqs.1b3c.exm.ltk.mb8.cyh.1e4q.2b8.d4k.62m.val.tx4.e6v.ko1.16c6.ecm.bwh.3ui.sgs.1d16.41i.hkl.1e5n.x55.rkk.4i8.6dr.nyw.13g3.8w3.nep.16py.qr3.5g5.kyb.lae.vjx.eyl.138u.i2v.wje.3he.13ul.ys4.nyi.9ve.14rc.11jj.13ir.9vr.1efw.3gc.14qb.fy6.15ix.7gc.urv.cf9.16db.1dib.7vh.140p.amq.178o.sys.1bx7.htp.5og.z92.cr2.rrk.72p.1aw.fyn.11fs.wvk.f3e.1y9.14c0.msg.10p6.yj1.tvf.iuq.a6j.188t.zxy.ked.yt.617.14p1.tje.z89.1d0q.1cnj.7jz.qg0.g64.ds2.1ch6.hol.6e1.dpg.obd.r9r.145g.ou5.ctt.1dov.1w1.2od.1aj2.80r.94m.1eda.5l8.5uc.ej2.bgs.19co.gyg.13ud.9bf.djv.z8m.18lf.tfh.e1w.gfy.kai.1864.mvg.a47.146i.fgy.tm6.cbr.sw8.1bqc.lnl.o5p.bmw.h4.6bp.15ct.omr.j5q.1d7n.9tb.zen.1614.u0p.ezw.1717.lwy.tvj.6in.17jq.d76.11un.an5.1ava.166o.6u9.op6.12rr.dtp.cbx.dox.6wh.kba.lw9.zjx.j8j.1bv6.qsa.icf.aex.8vy.d3w"
     }
    ],
    "slots": [
@@ -183,7 +183,7 @@ window.ROOM={
     "11qkm8g1vn6yi3",
     "i4c7fjjlw938",
     "11pdbhe1f97h9h",
-    "1weu1gwzalxim"
+    "1ukeyun172rqw7"
    ]
   },
   {
@@ -235,45 +235,40 @@ window.ROOM={
   },
   {
    "id": "numbers",
-   "subject": "Pop culture and news",
-   "name": "2026 by the numbers",
+   "subject": "Formula 1",
+   "name": "F1 pit wall",
    "spot": "the scoreboard",
-   "color": "#0077B6",
+   "color": "#C1121F",
    "type": "code",
-   "story": "Ms. Mack’s scoreboard runs on current events. She says that counts as science.",
-   "task": "Fill in each missing digit. Enter all five in order.",
+   "story": "Ms. Mack’s scoreboard only cares about Formula 1.",
+   "task": "Fill in each missing digit. Enter all six in order.",
    "prop": {
     "kind": "list",
     "items": [
-     "Astronauts who flew around the Moon on Artemis II:  __",
-     "Countries that hosted the 2026 men’s World Cup together:  __",
-     "Super Bowl LX, in regular numbers:  __ 0",
-     "Candles on America’s birthday cake on July 4, 2026:  2 __ 0",
-     "The Toy Story movie that came out in 2026: Toy Story  __"
+     "Teams on the grid in 2026, now that Cadillac has joined:  1 __",
+     "Points for winning a Grand Prix:  2 __",
+     "Kimi Antonelli’s age when he became the youngest world champion ever:  __ 0",
+     "Dry tyre types at a race weekend (red, yellow and white):  __",
+     "World titles Lewis Hamilton has won:  __",
+     "Red lights that come on before the start:  __"
     ]
    },
-   "placeholder": "5 digits",
+   "placeholder": "6 digits",
    "numeric": true,
    "hints": [
-    "The World Cup hosts were all in North America. In Roman numerals, L is 50 and X is 10.",
-    "America declared independence in 1776. Artemis II had three Americans and one Canadian on board."
+    "There were 10 teams before Cadillac. The tyres are soft, medium and hard. Second place gets 18 points, and the winner gets 7 more.",
+    "Hamilton is tied with Michael Schumacher for the most titles, at seven. It’s lights out and away we go after five red lights."
    ],
    "sealed": [
     {
-     "tag": "1k2wfbw1jspfsb",
-     "box": "18ns.b0e.mil.o0f.6rf.3hr.mhm.ois.176w.l9f.1aoq.kz.1cq3.1anc.14ce.bx7.n3t.1bgt.9hs.15f.sm2.16e7.xp8.abq.7o6.9ip.u0p.d2h.xat.f0y.iyy.iag.28m.14fj.13oh.c7y.uyr.bc3.58p.ntt.urc.zg5.18h1.rq7.xgp.lg6.17jv.800.11vr.p2i.1col.fmm.17oz.169l.91e.15xg.ljp.s85.2ot.1e1p.bgl.bkc.fxr.hfh.14pp.huz.1ayv.en8.o2j.5w9.2dn.h6l.165p.sy6.132c.giu.1api.123x.8sx.nht.rsj.140u.11fq.aiw.dem.dmn.w5w.weo.sv2.stf.biv.184l.6mf.1avd.ckf.1dal.1bzm.qpb.vo0.ue0.o5q.8as.11en.m4a.fn.4l0.o7x.136d.2u3"
-    }
-   ],
-   "traps": [
-    {
-     "tag": "2zi6zs1tb3ro3",
-     "box": "bo5.15lp.kqa.1adk.4nv.r7r.1b5o.av3.7sg.dt.ofe.f84.42b.uiq.8wl.l2d.1dsa.gpd.18k6.150s.zi2.2hj.b9e.3ew.3v.j2k.ueh.dhb.6jf.zva.15av.3yc.10ay.ve9.wyb.14zw.13he.5bj.n0x.19g7.j77.1b9z.3qz.7ki.ju2.j58.p4l.xph.1052.py1.126d.i5q.tns.ux7.1cqr.nnn.1025.9fw.v3b.gf2.kzv.kar.14a.o06.13ui.1bwx.vtv.hfr.4p3.zlx.suv.lfy.oeb.du5.4r6.ig.x1e.ivn.183y.nrx"
+     "tag": "s8v9q15w19it",
+     "box": "3x2.uio.17mw.xyt.10ey.14yn.10dc.tmm.xea.1a82.145t.49h.jzj.i4r.1c7x.l02.vak.p20.10xp.137v.14my.agz.64s.bfz.16lv.4dy.12gp.179a.oyl.ol2.rwc.x11.13as.12mc.itx.eb1.11xt.ok3.9r3.xrl.rw.xm4.ana.vf4.r83.x0m.mqb.zzw.148k.fvb.16f3.t0m.14gh.we1.tjb.12hl.1bru.zfs.vfn.lcp.en0.5aq.1aql.r01.ar3.1u5.im3.nbq.izz.d08.4rg.13fa.19up.140j.n5j.5f6.10wb.oo0.bi.jt2.mjv.4fc.92r.3lj.xtl.13za.r4b.2vj.1dmc.kys.3ub.bfm.ay6.7g.l7.1t5.xww.9cg.168l.1e50.et9.n2"
     }
    ]
   },
   {
    "id": "poster",
-   "subject": "Science",
+   "subject": "Chemistry",
    "name": "Element poster",
    "spot": "the science poster",
    "color": "#00A88F",
@@ -375,144 +370,152 @@ window.ROOM={
   },
   {
    "id": "breaker",
-   "subject": "Science",
-   "name": "Breaker box",
-   "submit": "Restore power",
+   "subject": "Biology",
+   "name": "Animal power",
    "spot": "the breaker box",
    "color": "#FF7A1A",
    "type": "switches",
-   "story": "Ms. Mack cut the power to the secret lab. Each switch has a science claim on it.",
-   "task": "Turn ON every true claim. Leave the false ones OFF.",
+   "submit": "Restore power",
+   "story": "Ms. Mack cut the power to the secret lab. Each switch has an animal fact on it, and some of them are lies.",
+   "task": "Turn ON every true fact. Leave the false ones OFF.",
    "items": [
-    "Mitochondria release energy that the cell can use.",
-    "Photosynthesis takes in oxygen and gives off carbon dioxide.",
-    "In DNA, adenine (A) pairs with thymine (T).",
-    "Sound travels faster through empty space than through air.",
-    "An object can keep moving even when the forces on it are balanced.",
-    "We have seasons because Earth gets closer to and farther from the Sun.",
-    "Antibiotics kill viruses, such as the flu.",
-    "At sea level, pure water boils at 100 °C."
+    "Sea otters sometimes hold paws while they sleep so they don’t drift apart.",
+    "Camels store water in their humps.",
+    "An octopus has three hearts.",
+    "Wombat poop is shaped like cubes.",
+    "In the wild, penguins and polar bears live side by side.",
+    "In natural selection, a giraffe stretches its own neck and passes the longer neck to its babies.",
+    "A house cat and a tiger share about 95% of their DNA.",
+    "The Arabian oryx, the UAE’s national animal, died out in the wild and was brought back."
    ],
    "hints": [
-    "Exactly four claims are true. Sound needs something to travel through.",
-    "Seasons come from Earth’s tilt. Antibiotics work on bacteria. Balanced forces mean no change in motion, not no motion."
+    "Exactly five are true. A camel’s hump is mostly fat. The cube one sounds fake, but it isn’t.",
+    "Penguins live in the south and polar bears live in the Arctic. In natural selection, animals born with helpful traits survive and pass them on."
    ],
    "sealed": [
     {
-     "tag": "kp9bmzfhk639",
-     "box": "xro.1aro.s9x.11f2.3t6.i56.1329.jo6.abs.zdj.182x.19ln.v50.30m.19w2.11t0.rtl.evk.dbg.14yy.ri0.6jw.2kd.12ub.14yo.x10.13zm.1bva.8v1.1jv.192m.1233.xt6.14qp.eh3.9qt.fe5.1ch2.fz0.itk.tux.1a8l.92j.12kw.9ht.5ey.vc2.rh.61z.pyg.17zk.auj.6i2.17b5.708.18iw.r33.xd0.tbm.ejg.x1n.fq2.pjs.38u.18md.10l5.e98.qpw.1d04.1bs2.9jx.dvf.1d9q.n4j.15yu.1aqx.127f.y2h.tyz.s5c.7rl.mv7.q38.152q.lw5.1884.uj0.9ig.11o0.ai4.180f.qfp.1bav.4w2.144p.1864.7kp.7kx.5lf.1120.e2.121k.1d8j.npa.17pr.r7j.i3e.nuq.319.5l8.km8.4b7.wxl.1529.14hx.gei.a0i.158q.s8b.kv4.ng7.10nr.ao4.emb.1daa.185t.e4d.8yo.7s5.jnx.13yi.1dlf.11zw.10vw.aku.8yt.186g.y4l.xhv.11dq.18oh.c0a.gsf.1c71.vdv.l6p.pof.fei.6xa.19b5.hbf.c8n.py4.132k.p9q.v4h"
+     "tag": "1bta190122t3qh",
+     "box": "1bp2.bjv.lez.136z.po8.o8b.ner.rmj.wrd.oii.zti.e6y.10h6.16aw.tyw.5pk.ama.2qe.13y2.130n.elt.lol.122t.10n3.58h.3fr.10np.189m.pv9.17yd.di5.mnw.zz1.11ka.mat.14fc.17t3.1cnh.2i2.k7.14xu.7d8.1ajl.s8a.19mx.sg2.14dw.h92.6wk.r8q.61m.g1a.am6.197d.z84.31o.mda.6o.rgq.p2i.107x.3jg.yg3.2be.n6g.22g.noa.nz3.u1v.dkt.103h.vp3.8s6.zd3.ybw.5xt.stc.5mb.1900.yqb.nbp.sjr.1dkj.1coj.qq8.bin.s1p.10z1.7cu.1afd.mz.by5.wue.t84.1ce8.jyb.3pq.ddd.yg8.156z.rbb.167w.etg.kkd.1349.hkx.270.14pc.15cn.r9d.tj4.ily.60n.ox2.lgz.157w.i5b.9ps.ewn.2pt.13ly.f0u.yv0.129r.1b3w.12i1.11sz.1aq.ezu.1903.sn4.1cz6.nmj.13x6.iwu.1drx.15pa.18cg.1bc4.ye5.jd4.i89.9mv.1a8l.bf0.fk0.kfp.100i.kgn.6pl.11kb.wtu.d0k.xlt.494.1d4f.10wt.556.mg7.7yg.u81.5ko.4rp.fw5.kbk.wuc.s7t.f4u.giv.tu8.bt5.ob7.2pb.191v.yzt.hce.uo3.1pr.td0.r5h.16u9.vz2.16t0.jec.mwn.9b4.fea.1kj.7ge.30g.5wq.h5d.1awl.s68.k52.g8o.13qr.lwy.qm5.onv.pwu.umn.117q.1dvz.kvf.zad.3zd.a8i.13m3.qh1.aa2.x8x.1cr3.gqn.9nh.1z6.84x.104t.13o0.18vq.1v5.pq5.m51.1nq.co.ykc.bdx.1cx7.y96"
     }
    ],
    "slots": [
     "1b5wc6e1mnmk99",
     "142kjpbggadte",
     "d4dq2v1hghrm2",
-    "fyv72o1jj95ss",
-    "x4eokvci0cj9",
+    "15vy4dv1fo52gw",
+    "4loq2iymiz2e",
     "hwklw5xuqvg5",
-    "1ia1tgi1hn6se",
+    "16kh7qf1vxl8rt",
     "1hv8fbg1lus061"
    ]
   },
   {
    "id": "locker",
-   "subject": "Math",
+   "subject": "Modern World History",
    "name": "Locker 214",
    "spot": "the lockers",
    "color": "#2F6BFF",
    "type": "code",
-   "story": "This is Ms. Mack’s own locker. It has a four-digit combination.",
-   "task": "Solve all four. Each answer is one digit. Ms. Mack wrote down the order to enter them, somewhere in her classroom.",
+   "story": "This is Ms. Mack’s own locker. The combination comes from history class.",
+   "task": "Find the missing digit in each year. Ms. Mack wrote down the order to enter them, somewhere in her classroom.",
    "prop": {
     "kind": "list",
     "letters": true,
     "items": [
-     "Solve for x:  3x − 7 = 20",
-     "Solve for x:  2(x + 4) = 5x − 10",
-     "Find the slope of the line through (1, 3) and (4, 15)",
-     "Find the positive solution:  x² − 5x − 14 = 0"
+     "World War I begins:  191 __",
+     "The Berlin Wall falls:  198 __",
+     "The French Revolution begins:  17 __ 9",
+     "The United Nations is founded, right after World War II ends:  194 __"
     ]
    },
    "placeholder": "4 digits",
    "numeric": true,
    "hints": [
-    "For the order, look through the trash in the classroom. For B, distribute first to get 2x + 8 = 5x − 10. For C, slope is the change in y divided by the change in x.",
-    "For D, find two numbers that multiply to −14 and add to −5. They are −7 and 2, so it factors to (x − 7)(x + 2) = 0."
+    "For the order, look through the trash in the classroom. World War I lasted four years and ended in 1918.",
+    "The French Revolution and the fall of the Berlin Wall were exactly 200 years apart. World War II ended in 1945."
    ],
    "sealed": [
     {
-     "tag": "1bbga82zflbdn",
-     "box": "a00.u8q.hpe.161t.7dt.ufb.htc.19qr.5dj.sf3.156j.580.18bu.sdp.16yq.19hy.u19.326.kqi.19av.16v.stx.ume.5ms.9qj.lkq.1ctd.da1.oao.124v.s6y.ckl.atv.afc.gfq.akd.qi5.9cd.74c.172k.6e8.3pn.agy.7q2.1d6l.4nf.jpr.4x4.h3f.ktw.hzm.12za.29k.dqw.i14.gcj.rbo.uit.h6.3cg.7yk.2p4.1p0.tl1.otg.154b.q5f.2n0.klj.eqf.4oe.z41.s5e.25y.bnt.13r1.o2q.1dl.40s.7pt.mza.17a1.2rg.xnr.7zd.4z6.11g3.1b3p.5vw.12u4.mpo.6c1.12wq.rt7.21x.abi.52b.p2v.h4s.r2d.5qg.pr0.td2"
+     "tag": "kdq5h81hafldr",
+     "box": "1e8z.v5h.12mq.k3o.2k1.mhv.kfv.zb5.bit.r8u.qt9.5gw.1adu.42v.1dbz.lnx.zno.h44.cb8.n6w.1avq.yiu.b6.awz.1bvm.19bs.4zy.1ctw.wcs.14vv.j7p.8a1.6f6.czx.11jz.16x.fqz.xt5.n43.iyp.8f6.15yj.1cei.13v4.cfh.up5.145i.17q4.12aa.16tv.e8w.3rd.198t.18me.tix.bmq.lui.r4c.p2z.c4p.n5z.wk.3bn.qkh.1bm1.dmd.iyb.a6s.wk.fqw.jxc.cjw.pg.hch.zei.y86.33r.153d.s1l.sg0.tyw.ekw.feu.oid.95f.w8o.jtj.u7n.kov.t54.hli.16x6.13sr.14yt.u1o.ein.7gl.18hs.16r1.13jm.zwx.5e5.83d.xzm.mhy.jeu.g7m.a61.uoj.zmz.idh.1lw.k80.ztq.or.1c4g.j3.dj1.177a.15g4.8cv.ms8.116d.jfy.eyn.mx9.p19.oce.kcj.dwt.15pz.tet.rdr.pwe.ucp.eh5.yhw.38t.14hd.xjv.18p8.e51.kxp.16cx.pzj.1czt.bro.1dmy.j0v.q4e.nqq"
     }
    ],
    "traps": [
     {
-     "tag": "1qm19ramsls9u",
-     "box": "153m.13ul.ebi.tti.q6g.8gl.9ld.72k.xcg.u4e.11ic.r6c.13nv.oy3.1nl.hlz.sgm.18xa.mt0.14ls.2mo.1b8p.1cv2.1ay.i3.112g.6y5.18un.cf.16ms.c26.17sn.1009.bn6.16x0.1691.1a4z.1czn.rdc.pdz.von.17h6.17h5.qnr.11mt.1cim.ylc.1bcx.218.yfw.m60.38l.19vf.cuz.10u9.a4a.1b3m.bgj.zwe.ght.pce.e77.7wd.9bh.xjf.p2g.135u.52y.a65.t7g.gs3.zuj.pjd.1e4f.v0f.12xt.17ni.x4t.g54.ph3.r01.1cw5.1did.5kg.b0p.53b.gh0.5lv.zn0.rjz.t27.fur"
+     "tag": "1aqqy9d7pgkeb",
+     "box": "1c9u.8dr.s9q.kc.4kg.13t5.18fs.r6b.6u6.134.128g.9ey.hzk.19wa.145.bt0.8b7.oxb.aje.6s8.djv.lu4.ul0.13wq.2h9.19rl.1cv6.gz8.182p.h0k.pqh.1a6l.z02.fjm.u39.k7m.7lj.wyr.8p5.1qv.att.6w4.pl7.rsr.12av.t9.zoi.cl0.5dx.3h5.fzc.6qe.kxk.hza.16ue.4cz.c2s.14we.11bx.162c.xgj.7lr.vnk.bcz.4cq.21l.hs8.r6u.aoq.1r9.1240.sx0.1632.1dhk.uoe.5vv.zy8.1583.mdj.gdr.vt0.xhz.c91.19br.qqq.9ue.lrs.mw6.jhy.dwm.47j.oqz"
     }
    ]
   },
   {
    "id": "snacks",
-   "subject": "Math",
+   "subject": "Algebra",
    "name": "Snack cart",
    "spot": "the snack cart",
    "color": "#F0382B",
    "type": "code",
    "story": "The snack cart opens for exact change only. The prices are gone, but three receipts are left.",
-   "task": "Find each price. Then work out what Ms. Mack pays, in dollars, after her discount. She keeps forgetting how much it is, so she wrote it down in her classroom.",
+   "task": "Find each price. Then work out what Ms. Mack pays, in dirhams, after her discount. She keeps forgetting how much it is, so she wrote it down in her classroom.",
    "prop": {
     "kind": "receipts",
     "slips": [
      [
-      "2 bobas + 3 fries",
-      "$21"
+      "2 fries + 3 karaks",
+      "AED 42"
      ],
      [
-      "1 boba + 1 fries",
-      "$9"
+      "1 fries + 1 karak",
+      "AED 18"
      ],
      [
-      "1 boba + 1 fries + 2 pizza slices",
-      "$17"
+      "1 fries + 1 karak + 2 samosas",
+      "AED 34"
      ]
     ],
     "order": [
      "Ms. Mack’s order",
-     "2 bobas + 2 fries + 3 pizza slices",
+     "2 fries + 2 karaks + 3 samosas",
      "Minus the teacher discount"
     ]
    },
-   "placeholder": "Total in dollars",
+   "placeholder": "Total in dirhams",
    "numeric": true,
    "hints": [
-    "Double the second receipt: 2 bobas + 2 fries = $18. Compare that with the first receipt.",
-    "Fries are $3 and a boba is $6. Use the third receipt for the pizza. The discount is on a note in the classroom trash can."
+    "Double the second receipt: 2 fries + 2 karaks = AED 36. Compare that with the first receipt.",
+    "A karak is AED 6 and fries are AED 12. Use the third receipt for the samosas. The discount is on a note in the classroom trash can."
    ],
    "sealed": [
     {
-     "tag": "u22ln01g6mbip",
-     "box": "1bch.4xv.ta2.w9u.qox.w3i.sxt.pfv.7g9.81n.14qj.upl.1beg.33s.oob.19sb.ji1.lvh.1bsj.98o.ilv.z97.1as8.ei2.1a43.17xz.wa8.14be.1e5b.utk.e16.x9f.mfq.23y.s53.s12.6gq.r9q.boi.gwj.pwo.nc5.ayc.cqh.4lz.hvk.c2a.1cau.mgp.7e.emj.rwm.yl8.11y6.d7g.b5f.1cf0.nit.mmn.15gq.1806.a0t.1zd.702.14op.111b.x1i.o84.1bs4.113a.fvu.ej.7zz.zfc.yif.gxz.128l.16ou.wzb.dli.12g6.10du.dmr.1egk.1azi.tih.6.h28.19oq.iy0.1cnv.woq.q2x.l88.12bp.16g0.q98.1457.1csi.157f.14xn.1bwh.tr3"
+     "tag": "1z01jr3wnrf5e",
+     "box": "h79.r2b.13g3.1d79.12uz.11mc.14wj.19mt.gx8.iw0.11wz.101k.10wb.aoy.fqz.hwx.yrz.elz.j6x.3uz.45a.8kb.120p.15z4.14xf.19zp.175e.1dsl.1dwk.nr1.jpc.93d.2g4.1234.x24.bde.vev.6wn.yqr.r0j.1axx.utt.8sl.18nh.344.weg.19jg.1ph.vqt.rsn.bv1.y02.j3h.qya.3tp.16t9.ynb.9eb.5ij.1a8d.wxo.por.z35.705.u5e.dyq.6ce.13hg.1dfl.lc1.16gr.z7x.u54.vcq.189h.b3e.t03.1drq.7yj.qzm.5xb.ezv.14pq.3cx.ypb.xaq.135r.192.e18.nxj.7u5.xcq.h4g.scj.boh.1avj.14zh.6kb.1ej9.13hb.eaj.41y.qyr.12wn.14o6.19c2.im3.21x.mbn.v7n.19ro.5bp.18ub.54s.85e.azl.8i3.17zy.xfd.1x0.130r"
     },
     {
-     "tag": "qqasfd1jcvqmm",
-     "box": "xw5.14xq.lw8.3n2.ohr.z5r.14jy.19a4.co2.t0f.12pc.e1f.13u7.5pt.uv5.j2w.xcm.191r.yfn.spu.i3m.7iu.clr.5cx.llc.13wm.118u.1aq2.e9y.vej.130k.15d8.lj9.tms.mnc.44a.15vp.ywk.1eei.1471.x9g.1app.rb9.fe7.3ue.15iu.4yj.7nv.r1t.h0s.rkp.14b9.uef.uhl.19a3.13mh.1dt3.r50.1c85.up8.cvm.ahl.pub.17ad.843.tgn.y8b.15vh.137d.cup.17tr.rd9.10nj.oaw.7ca.1533.1clc.rlq.syz.181m.y0q.d1x.11rp.hy4.69h.yvp.ool.az8.9f8.16o1.lv1.28j.wxs.oc8.b1v.1cpk.qwz.138m.wcw.f01.cnr.11tn.hj4"
+     "tag": "nk8wvm1s6sv6e",
+     "box": "kcl.die.poe.89p.itn.b2.zzm.18i5.kfu.vvf.5wp.13wm.39p.56t.18k4.5hu.10oe.5wc.4fv.lfk.urj.6kj.2dw.72z.r6z.15ay.at4.36y.1aif.jc3.b3l.15gk.29p.74x.9n9.fl.1cma.14la.kvr.an1.kq0.b7j.gyv.181e.14nh.19rw.qt.17io.4s5.16ct.5x5.twj.xoj.t5e.c8w.16f9.1b6v.xls.16jp.9sk.jbw.1afw.10j1.ttf.zqx.l9c.lat.17yz.16sb.1bb6.3ai.yig.i9g.u34.u70.bbn.r3c.6d0.axf.riv.odg.6h0.17dy.16ci.uvp.1dhp.vgb.647.s1x.bwb.rmz.2sa.n8x.q2j.sun.14sr.tv3.a3h.z1i.tie.b8t.t3b.a9o.1bxy.13c3.10pv.n0c.5ku.9fo.nmj.79l.4il.cyx.bf1.4wh.ske.1d39.16r0.ny.7dc.cg0"
+    },
+    {
+     "tag": "9x7j4u13d3b7q",
+     "box": "pi1.fja.rb1.178q.17ul.5j1.vlg.7uo.dba.j5z.d3k.ymx.129y.fli.kz1.1e0r.xt9.p0n.bs3.ovi.6wa.js2.mu9.hlf.1005.xht.pmd.2y8.ump.4or.m91.19ix.g30.52n.bcp.zxt.ta8.t4o.1ams.50s.2gk.2tp.98j.cmx.1ax5.1527.1dz7.19gv.x5n.okx.kwp.19ih.961.xui.qao.763.17ou.b5x.10o4.i41.17c5.ja2.1eb1.13l1.8fk.3vf.n72.wqx.115n.1c3q.9c0.9jq.8d3.vk2.205.uy5.j0f.i6f.jk8.12hf.184b.v5d.f2x.s5g.sn5.6y1.nko.nt3.1eh.191t.bwf.se7.1aaq.h7b.136i.116a.6j2.1bnu.141i.j4e.17tw.g9j.17or.ezt.pbz.2l1.xyt.924.17of.ggm.5ty.tj1.qab.962.et0.fst.fm6.olq.o5a.13i2.1bh7"
+    },
+    {
+     "tag": "8pxpja51qspj",
+     "box": "9u8.1bgi.ilm.2lx.9xt.6zd.12yz.dtk.1ef8.78b.hcq.uzj.1cgl.5xs.y6s.16sl.s8c.mji.1dp4.un.o8s.14x0.4ty.9sj.8fj.1bxd.g11.pi.lc6.n53.1c4g.btf.zlv.l0d.156q.j37.c1q.iry.163a.r63.19od.1czr.12jf.uci.e9l.947.2r2.13tm.1688.zpi.1dhd.fkf.1czs.au6.ixo.7yx.k2h.19ul.l4g.hqp.16yc.17n4.1u.z71.1bqv.sav.pst.11qf.klo.9s3.zuv.8md.pk7.1cib.osy.e5u.1bbr.16pk.vmg.pl9.x1u.pg6.zm2.33.dxs.12jj.ygw.ovv.trk.vzt.ixu.hkq.kgn.1boe.e0y.fig.6hs.1b23.ngg.18fu.bc1.azg.19hn.1e2w.13bt.vzu.dma.1wk.z48.1b0s.108m.6ew.8kt.jdo.2o5.9us.yz3.14tb.r0k.swa.oky"
     }
    ],
    "traps": [
     {
-     "tag": "pmdqn7untgx6",
-     "box": "1as6.zbe.14xg.a6r.k4x.oko.1c4o.f29.dwf.26n.yg3.zw0.14pj.16m2.15cv.o9f.g6y.nc8.1dco.zng.1dyq.1e92.198u.pa2.ifg.6xz.sfc.5of.15kd.r6a.smm.z0u.kfn.1614.ld4.16nc.vir.3d9.18ir.16eu.d5v.eoh.16og.5wx.kd6"
+     "tag": "1rsu7wnwcaccr",
+     "box": "j0v.pm5.1854.iz4.xkr.11xw.4xn.19p0.lmb.9jx.rsa.pyz.yct.6th.ifh.18ka.12sd.gwb.kg5.yea.18q6.on9.u01.b5y.dr3.mki.115.fhz.ou2.9tz.aa8.g2e.1358.174t.33k.194w.19mz.sh6.txq.hvx.it3.zy.m73.xzb.c47"
     },
     {
-     "tag": "rqiws81rd19as",
-     "box": "gfe.zc8.164t.1cqa.10wo.vak.96t.8c.lla.vi1.kp9.uh.10hp.647.s5o.1a8c.12hj.c7v.14jz.aha.10xl.gp9.1dw7.qte.219.i8r.662.rqz.b4w.12yh.iil.dvm.frg.af2.g9p.1c7n.ugv.166g.ti8.mae.m16.15km.2s9.144m.1ees.13de.utt.jxm.1ah3.65a.1aw9.lpy.y74.2wc.3gz.sdb.18lf.byr.1as"
+     "tag": "9a8crcg4k11j",
+     "box": "1dmp.pz9.ik1.54m.veg.pml.n1p.ksm.bcu.2pj.rzr.dfg.ndb.q1q.vog.500.oc8.wyf.pjz.3u6.kx8.aqx.jb9.2hq.soh.12cr.n8s.1io.3gs.15s.i0w.ntm.1ir.s7.4fh.1clj.37s.1dyl.1dtz.cp5.zxi.y52.c9.lf3.583.y57.esl.svv.jbh.8kd.p45.r12.8w8.19a5.rcw.zi2.qpl.66.d6a"
     }
    ]
   },
   {
    "id": "desk",
-   "subject": "English",
+   "subject": "English 10",
    "name": "Confiscated diary",
    "submit": "Open the clasp",
    "spot": "Ms. Mack’s desk",
@@ -560,7 +563,7 @@ window.ROOM={
   },
   {
    "id": "books",
-   "subject": "English",
+   "subject": "English 10",
    "name": "Book club chat",
    "spot": "the bookshelf",
    "color": "#00A2E0",
@@ -624,45 +627,33 @@ window.ROOM={
    ]
   },
   {
-   "id": "civics",
-   "subject": "U.S. government",
-   "name": "Constitutional hall pass",
-   "spot": "the Constitution poster",
+   "id": "leaders",
+   "subject": "World leaders",
+   "name": "World leaders list",
+   "spot": "the scroll on the wall",
    "color": "#3B3FD8",
    "type": "code",
-   "story": "Ms. Mack only accepts a hall pass signed by the Founders. Fill in the number for each line.",
-   "task": "Each answer is one digit. Enter all six in order.",
+   "story": "Ms. Mack is planning a very exclusive party. This is the guest list.",
+   "task": "Name the country each person helps lead. The first letters spell the password.",
    "prop": {
     "kind": "list",
     "items": [
-     "Branches of the federal government",
-     "Justices on the U.S. Supreme Court",
-     "Years in one term for a U.S. senator",
-     "The amendment that protects freedom of speech",
-     "U.S. senators from each state",
-     "Years in one term for the president"
+     "President Claudia Sheinbaum, a former climate scientist and her country’s first woman president",
+     "Prime Minister Andy Burnham, who took over in July 2026",
+     "King Salman and Crown Prince Mohammed bin Salman",
+     "Prime Minister Giorgia Meloni, her country’s first woman prime minister",
+     "Prime Minister Mark Carney, who used to run his country’s central bank"
     ]
    },
-   "placeholder": "6 digits",
-   "numeric": true,
+   "placeholder": "5 letters",
    "hints": [
-    "The branches are legislative, executive and judicial. Free speech was at the very top of the Bill of Rights.",
-    "A senator’s term is three times as long as a House member’s two-year term. The Supreme Court has an odd number of justices, just under ten."
+    "The first country is just south of the United States, and the last one is just north of it. The second has a king named Charles.",
+    "The third is the UAE’s biggest neighbor. The fourth is famous for pizza. The password is something you’d play at a party."
    ],
    "sealed": [
     {
-     "tag": "1yu200jjklxvl",
-     "box": "18e.oyd.kds.14pj.6yt.17uf.1cru.lxp.uo5.1bcf.ycz.9li.ti0.n47.jmx.mbu.10z7.19zo.117o.vo8.1dwf.91i.1361.m6c.1c8r.knt.18y4.w00.13de.ora.m3m.1e55.y1h.c7c.5py.18jv.1biw.13gn.v0t.1egz.frq.c53.11r5.1bl2.1bye.nj3.p8h.s05.m4d.3jv.e5j.14g4.1ek9.ro8.83d.14x6.16gl.v7t.127i.ce2.uwf.hn2.alu.9zk.1e7r.qlh.del.zj9.izt.ws3.6xw.1bep.18v3.1414.erm.j7w.199y.x7d.8j8.18o2.4nu.w2n.55l.112d.l8b.172u.xsz.10zi.r1a.x3a.kfy.rqi.ym3.3gt.mb5.w9s.16x0.1oy.1dkk.9b.rxe.dbh.cnj.uoc.13rf.ui.41z.i9b.3gy.xsp.jut.on9.8mz.6fh.18ba.13t8.i6x.ynh.103j.13so.14pk.50s.q30.xse.cyn.7eq.7gj.11j3"
-    }
-   ],
-   "traps": [
-    {
-     "tag": "13u9w0lov5pik",
-     "box": "yul.tzq.xk8.7hq.u04.1a24.qvf.eoy.87h.fc1.179y.3bh.1amk.1h8.17c6.gif.kid.98e.xhw.ugm.r4n.pyx.eno.69l.mup.uta.18r.152u.nul.inc.2z4.x4v.mrq.757.16fy.115h.ipj.17n9.13xs.13xu.xpy.ok4.jgj.1agb.q6t.y66.qrt.qk0.1c49.95h.1061.kr6.1882.186e.mpd.bf7.121j.1bqn.1ba0.jj7.bcv.1chx"
-    },
-    {
-     "tag": "13u963jjamm9b",
-     "box": "9lm.1b01.fla.4q1.1aa3.8ur.oc9.q7w.1ml.167u.qc7.2mn.jtn.6wu.vbp.11ao.xf9.8fd.13b4.wf4.5qt.13mf.1d9w.1e8j.mc1.1zq.66s.cho.i80.1oz.j1m.17ko.e57.fkx.em9.vv7.oli.z3.spz.14km.12yg.12c0.ql2.rbn.yoq.skq.qi3.tuo.mtj.wd7.5qv.l2k.l92"
+     "tag": "4a8bc716d6zg4",
+     "box": "4ee.crw.5r9.1bfz.1kh.12i8.b80.zbv.19q7.lib.5u.jm1.7gh.r5f.1cht.g83.xpk.11av.79k.z2j.c9z.j6o.tnw.xy.257.bhd.170a.vkt.6ns.1ebk.155j.15ba.ht2.n6w.90j.e10.y68.fyk.199f.cb9.wai.nfz.1ego.mof.rjz.18vi.1dzh.i1b.cf7.r73.10ux.129.17nu.1adq.187m.5hz.17k0.666.1dqg.gmy.haz.p7q.yiw.qsu.vsr.jwd.1bm1.hyu.8eu.z8.1dlt.im5"
     }
    ]
   },
@@ -681,7 +672,7 @@ window.ROOM={
      "Russia launched a full-scale invasion of this country in February 2022.",
      "This country has the most people of any country in Africa.",
      "This country passed China in 2023 to have the most people in the world.",
-     "Its biggest city, Istanbul, is partly in Europe and partly in Asia.",
+     "In this country, you can cross a bridge from Europe to Asia and still be in the same city, Istanbul.",
      "The Suez Canal runs through this country."
     ]
    },

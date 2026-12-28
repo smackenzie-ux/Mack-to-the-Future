@@ -22,8 +22,8 @@ window.SCENES=(function(){
   g='<g transform="translate(0 22)">'+`<path d="M400 300h108" stroke-width="9"/><path d="M400 300v-34M508 300v-34"/>`+`<path d="M392 266h124l-10-26h-104z" fill="#FFD93B"/>`+r(396,320,116,86,'#F0382B')+`<circle cx="422" cy="418" r="12" fill="#fff"/><circle cx="486" cy="418" r="12" fill="#fff"/><path d="M416 284h20l-3 36h-14z" fill="#C98BFF"/><path d="M427 284l7-14"/><path d="M446 296h18l-3 24h-12z" fill="#fff"/><path d="M449 296v-12M455 296v-15M461 296v-12" stroke="#FFD93B" stroke-width="5"/><path d="M474 318l12-30 13 30z" fill="#FFB02E"/><circle cx="486" cy="309" r="2"/><text x="454" y="370" style="fill:#fff">SNACKS</text>`+'</g>';
   O.snacks=hot('snacks',g,512,272);
   // constitution
-  g=`<path d="M744 100q-12 0-12 13t12 13h4v118h100v-118h6q12 0 12-13t-12-13z" fill="#FFF1C9"/><text x="800" y="150" style="font-size:16px">We the</text><text x="800" y="168" style="font-size:16px">People</text><path d="M764 186h70M764 200h70M764 214h44" stroke-width="3"/><path d="M814 226l8-12 12 6" stroke="#3B3FD8"/>`;
-  O.civics=hot('civics',g,860,96);
+  g=`<path d="M744 100q-12 0-12 13t12 13h4v118h100v-118h6q12 0 12-13t-12-13z" fill="#FFF1C9"/><text x="800" y="150" style="font-size:16px">World</text><text x="800" y="168" style="font-size:16px">Leaders</text><path d="M764 186h70M764 200h70M764 214h44" stroke-width="3"/><path d="M814 226l8-12 12 6" stroke="#3B3FD8"/>`;
+  O.leaders=hot('leaders',g,860,96);
   // globe
   g=r(748,366,110,72,'#FFD93B')+`<path d="M768 366h70M803 366v-14"/><path d="M803 252a50 50 0 0 1 0 100" fill="none" stroke-width="6"/><circle cx="800" cy="302" r="41" fill="#2F9BFF"/><path d="M778 276q16-10 24 2t-6 18-6 18q-18-6-22-20zM814 296q14-6 20 4t-10 26q-14-8-10-30z" fill="#5BD63A" stroke-width="3"/>`;
   O.globe=hot('globe',g,852,262);
@@ -41,7 +41,7 @@ window.SCENES=(function(){
   O.news=hot('news',g,580,86);
   g=r(956,96,200,176,'#FFD93B',8); [['#FF4F9A',0,0],['#2BD4D9',1,0],['#FF7A1A',2,0],['#fff',0,1],['#7A4DFF',1,1],['#5BD63A',2,1]].forEach(([f,x,y])=>{ const X=968+x*61,Y=130+y*68; g+=r(X,Y,54,60,f,4,'stroke-width="3"')+`<circle cx="${X+27}" cy="${Y+24}" r="11" fill="#FFE3C2" stroke-width="3"/><path d="M${X+9} ${Y+57}q18-32 36 0" fill="${I}" stroke-width="3"/>`; }); g+=`<text x="1056" y="122" style="font-size:18px">CLASS OF 2026</text>`;
   O.yearbook=hot('yearbook',g,1152,100);
-  g=r(44,58,196,124,'#23104A',10)+`<text x="142" y="90" style="fill:#FFD93B;font-size:22px">2026</text>`+[0,1,2,3,4].map(i=>r(56+i*35,104,31,52,'#0F0626',4,'stroke="#FF7A1A" stroke-width="3"')+`<text x="${71.5+i*35}" y="140" style="fill:#FF7A1A;font-size:28px">?</text>`).join('');
+  g=r(44,58,196,124,'#23104A',10)+`<text x="142" y="90" style="fill:#FFD93B;font-size:24px">F1</text>`+[0,1,2,3,4,5].map(i=>r(54+i*30,104,26,52,'#0F0626',4,'stroke="#FF7A1A" stroke-width="3"')+`<text x="${67+i*30}" y="140" style="fill:#FF7A1A;font-size:28px">?</text>`).join('');
   O.numbers=hot('numbers',g,236,62);
   const bulbs=(n,cx,y,gap=22)=>Array.from({length:n},(_,i)=>`<circle class="bulb" cx="${cx+(i-(n-1)/2)*gap}" cy="${y}" r="8" stroke-width="3"/>`).join('');
   const peek=(x,y,w,h,id)=>r(x,y,w,h,'#D9F7FF',6)+`<clipPath id="${id}"><rect x="${x+2}" y="${y+2}" width="${w-4}" height="${h-4}" rx="5"/></clipPath><g clip-path="url(#${id})"><image href="ms-mack.png" x="${x-7}" y="${y+6}" width="${w+14}" height="${w+14}"/></g>`+r(x,y,w,h,'none',6);
@@ -65,6 +65,6 @@ window.SCENES=(function(){
   h+=at('locker',28,130,50,98,1.13)+at('phones',236,96,306,112,1.55)+at('breaker',1108,150,570,112,1.2)+door(724,4,'#FF4F9A','#2F6BFF','w2','KEEP OUT')
     +O.yearbook+`<path d="M1010 440v-70h90v70" fill="#fff"/>${r(996,336,118,40,'#C9D3E6',10)}<path d="M1056 336c0-24 22-24 22-6" fill="none" stroke="#2F9BFF" stroke-width="6"/></svg>`;
   let l=base('Ms. Mack’s secret lab','#FF7AB8','#FF8DC3','#2BD4D9','#6BE7EA');
-  l+=at('snacks',384,262,56,214,1.22)+at('civics',732,100,264,96,1.45)+at('globe',748,252,512,196,1.32)+O.numbers+O.machine+'</svg>';
+  l+=at('snacks',384,262,56,214,1.22)+at('leaders',732,100,264,96,1.45)+at('globe',748,252,512,196,1.32)+O.numbers+O.machine+'</svg>';
   return {class:c,hall:h,lab:l};
 })();
