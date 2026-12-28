@@ -1,5 +1,5 @@
 (function(){
-const R=window.ROOM, KEY='mack-to-the-future-v5', app=document.getElementById('app'), dlg=document.getElementById('dlg');
+const R=window.ROOM, KEY='mack-to-the-future-v6', app=document.getElementById('app'), dlg=document.getElementById('dlg');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const MACK=['Nope! I can hear you guessing.','How dare you?','0 points. The lock and I both say no.','So close. Actually, I have no idea if that was close.','Not it. Touch grass and retry.','That’s what the last group said. They’re still in here.'];
 const YAY=['You cooked!','Locked in!','Ate and left no crumbs!','Main character energy!','You’re off the charts!','Okay, that was a good one.','I should have made these harder.'];
