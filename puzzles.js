@@ -1,6 +1,6 @@
 /* Clues and hints can be edited here. The "sealed" parts hold the answers in scrambled form. */
 window.ROOM={
- "minutes": 30,
+ "minutes": 35,
  "hintCost": 30,
  "places": [
   {
