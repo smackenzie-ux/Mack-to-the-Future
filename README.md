@@ -12,7 +12,7 @@ A 30-minute digital escape room for 10th grade advisory. Ms. Mack has decided th
 
 1. **Settings → General → Danger Zone → Change visibility**: make the repository public.
 2. **Settings → Pages**: under **Branch**, pick **main** and **/ (root)**, then **Save**.
-3. After a minute or two the game is at https://smackenzie-ux.github.io/Escape-Ms-Mack/
+3. After a minute or two the game is at https://smackenzie-ux.github.io/Mack-to-the-Future/
 
 ## Change something
 
