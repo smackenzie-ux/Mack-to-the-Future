@@ -9,6 +9,19 @@ window.Board=(function(){
     const m=String(s).trim().replace(/^(ms|mr|mrs|miss|dr|coach)[.\s]+/i,'').replace(/[\s.'’_-]/g,'').match(/^(\p{L}{2,20})0*([1-4])$/u);
     return m?m[1][0].toUpperCase()+m[1].slice(1)+m[2]:'';
   }
+  /* Checks the name against the advisor list. Returns {team} to play with, or {error} to show. */
+  const LIST=(window.ADVISORS||[]).map(a=>{ const [say,who]=a.split(' ('); return {say,who:who?' for '+who.slice(0,-1):'',id:say.replace(/[^\p{L}]/gu,'')}; });
+  function apart(a,b){ // how many letters differ between two spellings
+    let row=[...Array(b.length+1).keys()];
+    for(let i=1;i<=a.length;i++){ const next=[i]; for(let j=1;j<=b.length;j++) next[j]=Math.min(next[j-1]+1,row[j]+1,row[j-1]+(a[i-1]===b[j-1]?0:1)); row=next; }
+    return row[b.length];
+  }
+  function check(s){
+    const team=clean(s); if(!team) return {error:RULE}; if(!LIST.length) return {team};
+    const name=team.slice(0,-1).toLowerCase(), group=team.slice(-1), hit=LIST.find(a=>a.id.toLowerCase()===name); if(hit) return {team:hit.id+group};
+    const near=LIST.map(a=>({a,d:Math.min(apart(name,a.id.toLowerCase()),...a.say.toLowerCase().split(' ').filter(w=>w.length>3).map(w=>apart(name,w)))})).sort((x,y)=>x.d-y.d), best=near.filter(x=>x.d===near[0].d&&x.d<=2);
+    return {error:best.length?`Did you mean ${best.map(x=>x.a.id+group+x.a.who).join(' or ')}?`:`I don’t know that advisor. Use one of these last names: ${LIST.map(a=>a.id).join(', ')}.`};
+  }
   function device(){ try{ let d=localStorage.getItem('mack-device'); if(!d){ d=Math.random().toString(36).slice(2,12); localStorage.setItem('mack-device',d); } return d; }catch(e){ return 'none'; } }
   async function ask(url,body){
     const c=new AbortController(), t=setTimeout(()=>c.abort(),12000);
@@ -56,5 +69,5 @@ window.Board=(function(){
     load(); timer=setInterval(()=>{ if(!document.hidden) load(); },20000);
   }
   function stop(){ clearInterval(timer); }
-  return {on:!!URL,RULE,clean,join,sync,show,stop};
+  return {on:!!URL,check,join,sync,show,stop};
 })();

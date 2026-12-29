@@ -31,7 +31,7 @@ function start(){
    <form class="team"><label>Team name<input type="text" id="team" maxlength="28" autocomplete="off" placeholder="Rahim1" autocapitalize="words" spellcheck="false" aria-describedby="terr"></label><label class="lim">Time limit<select id="mins">${[20,30,35,40].map(m=>`<option value="${m}" ${m===R.minutes?'selected':''}>${m} minutes</option>`).join('')}<option value="0">No limit</option></select></label><button class="btn big go">Start the clock</button><p class="terr" id="terr" role="alert"></p></form></div>
    <div class="portrait"><img src="ms-mack.png" alt="Ms. Mack, smiling"><div class="sign">Advisory is forever</div></div></div>`;
   let asked=''; app.querySelector('form').onsubmit=async e=>{ e.preventDefault(); if(PV) return PV.show(1);
-    const team=Board.clean(app.querySelector('#team').value), say=t=>{ app.querySelector('#terr').textContent=t; app.querySelector('#team').focus(); }; if(!team) return say(Board.RULE);
+    const {team,error}=Board.check(app.querySelector('#team').value), say=t=>{ app.querySelector('#terr').textContent=t; app.querySelector('#team').focus(); }; if(error) return say(error);
     const go=app.querySelector('.go'), mins=+app.querySelector('#mins').value; go.disabled=true; go.textContent='Checking…'; const no=asked===team?'':await Board.join(team); asked=team; if(!go.isConnected) return; if(no){ go.disabled=false; go.textContent='Start the clock'; return say(no); }
     st={team,mins,place:0,t0:Date.now(),solved:{},hints:{},wrong:{},draft:{}}; if(carry&&carry.team===team){ st.left=carry.left||0; st.away=carry.away||0; } save(); Sound.play('door'); room(); scrollTo(0,0); };
 }
