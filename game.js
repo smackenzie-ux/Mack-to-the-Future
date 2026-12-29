@@ -1,13 +1,14 @@
 (function(){
-const R=window.ROOM, KEY='mack-to-the-future-v6', app=document.getElementById('app'), dlg=document.getElementById('dlg');
+const R=window.ROOM, KEY='mack-to-the-future-v7', app=document.getElementById('app'), dlg=document.getElementById('dlg');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const MACK=['Nope! I can hear you guessing.','How dare you?','0 points. The lock and I both say no.','So close. Actually, I have no idea if that was close.','Not it. Touch grass and retry.','That’s what the last group said. They’re still in here.'];
 const YAY=['You cooked!','Locked in!','Ate and left no crumbs!','Main character energy!','You’re off the charts!','Okay, that was a good one.','I should have made these harder.'];
 const pick=a=>a[Math.floor(Math.random()*a.length)];
 /* Teacher preview: opens only from the private link. It never touches a student's saved game. */
 const PV=(()=>{ const m=location.hash.match(/^#teacher=(\w+)$/); const key=m&&Safe.open('teacher',m[1],R.teacher); return key?{key,i:0}:null; })();
-let st=PV?null:load(), timer;
+let st=PV?null:load(), timer, carry=null; // carry: starting over doesn't erase a team's off-the-tab count
 function load(){ try{ return JSON.parse(localStorage.getItem(KEY)); }catch(e){ return null; } }
+function report(){ if(!PV&&st) Board.sync({team:st.team,locks:Object.keys(st.solved).length,hints:used(),wrong:wrongs(),left:st.left||0,away:st.away||0,escaped:!!st.end,secs:Math.round(elapsed())}); }
 function wipe(){ if(PV) return; try{ localStorage.removeItem(KEY); }catch(e){} }
 function save(){ if(PV) return; try{ localStorage.setItem(KEY,JSON.stringify(st)); }catch(e){} }
 const used=()=>Object.values(st.hints).reduce((a,b)=>a+b,0);
@@ -26,10 +27,13 @@ function start(){
   clearInterval(timer);
   app.innerHTML=`<div class="intro"><div class="copy"><h1>Mack to <span>the Future</span></h1>
    <p>Ms. Mack has decided that advisory lasts forever. Your only way out is the time machine hidden in her secret lab. Find it, and take it to your future before she catches you.</p>
-   <ul><li>Get through three places. Open every lock in one to reach the next.</li><li>Look at everything. Some clues are for a lock somewhere else, so keep scrap paper handy.</li><li>Each lock gives you a letter. The letters set the time machine.</li><li>Every hint costs ${R.hintCost} seconds.</li></ul>
-   <form class="team"><label>Team name<input type="text" id="team" maxlength="28" autocomplete="off" placeholder="Pick something good"></label><label class="lim">Time limit<select id="mins">${[20,30,35,40].map(m=>`<option value="${m}" ${m===R.minutes?'selected':''}>${m} minutes</option>`).join('')}<option value="0">No limit</option></select></label><button class="btn big go">Start the clock</button></form></div>
+   <ul><li>Split your advisory into 4 groups. Your team name is your advisor’s last name plus your group number. In Mr. Rahim’s advisory, group 1 is <b>Rahim1</b> and group 2 is <b>Rahim2</b>.</li>${Board.on?'<li>Every lock you open earns points for your advisory on the leaderboard. You’ll see how everyone did when you escape.</li>':''}<li>Get through three places. Open every lock in one to reach the next.</li><li>Look at everything. Some clues are for a lock somewhere else, so keep scrap paper handy.</li><li>Each lock gives you a letter. The letters set the time machine.</li><li>Every hint costs ${R.hintCost} seconds.</li><li><b>Stay on this tab.</b> The game counts every time you leave it, and Ms. Mack can see the count.</li></ul>
+   <form class="team"><label>Team name<input type="text" id="team" maxlength="28" autocomplete="off" placeholder="Rahim1" autocapitalize="words" spellcheck="false" aria-describedby="terr"></label><label class="lim">Time limit<select id="mins">${[20,30,35,40].map(m=>`<option value="${m}" ${m===R.minutes?'selected':''}>${m} minutes</option>`).join('')}<option value="0">No limit</option></select></label><button class="btn big go">Start the clock</button><p class="terr" id="terr" role="alert"></p></form></div>
    <div class="portrait"><img src="ms-mack.png" alt="Ms. Mack, smiling"><div class="sign">Advisory is forever</div></div></div>`;
-  app.querySelector('form').onsubmit=e=>{ e.preventDefault(); if(PV) return PV.show(1); st={team:app.querySelector('#team').value.trim()||'The Escapees',mins:+app.querySelector('#mins').value,place:0,t0:Date.now(),solved:{},hints:{},wrong:{},draft:{}}; save(); Sound.play('door'); room(); scrollTo(0,0); };
+  let asked=''; app.querySelector('form').onsubmit=async e=>{ e.preventDefault(); if(PV) return PV.show(1);
+    const team=Board.clean(app.querySelector('#team').value), say=t=>{ app.querySelector('#terr').textContent=t; app.querySelector('#team').focus(); }; if(!team) return say(Board.RULE);
+    const go=app.querySelector('.go'), mins=+app.querySelector('#mins').value; go.disabled=true; go.textContent='Checking…'; const no=asked===team?'':await Board.join(team); asked=team; if(!go.isConnected) return; if(no){ go.disabled=false; go.textContent='Start the clock'; return say(no); }
+    st={team,mins,place:0,t0:Date.now(),solved:{},hints:{},wrong:{},draft:{}}; if(carry&&carry.team===team){ st.left=carry.left||0; st.away=carry.away||0; } save(); Sound.play('door'); room(); scrollTo(0,0); };
 }
 
 function room(line){
@@ -48,7 +52,7 @@ function room(line){
   const lab=app.querySelector('.door .lbl'); if(lab&&all) lab.textContent='OPEN';
   app.querySelectorAll('.lk').forEach(b=>b.onclick=()=>openLock(b.dataset.k));
   app.querySelector('[data-door]').onclick=()=>openLock('door');
-  const rs=app.querySelector('.rs'); rs.querySelector('button').onclick=()=>{ rs.innerHTML='This erases your progress. <button class="link" data-y>Yes, start over</button> <button class="link" data-n>Keep playing</button>'; rs.querySelector('[data-y]').onclick=()=>{ st=null; wipe(); start(); }; rs.querySelector('[data-n]').onclick=()=>room(); };
+  const rs=app.querySelector('.rs'); rs.querySelector('button').onclick=()=>{ rs.innerHTML='This erases your progress. <button class="link" data-y>Yes, start over</button> <button class="link" data-n>Keep playing</button>'; rs.querySelector('[data-y]').onclick=()=>{ carry=PV?null:st; st=null; wipe(); start(); }; rs.querySelector('[data-n]').onclick=()=>room(); };
   clearInterval(timer); tick(); timer=setInterval(tick,500);
 }
 function travel(i){ if(PV) return PV.show(PV.steps.findIndex(x=>x[1]===i&&!x[2])); if(!isOpen(i)) return; st.place=i; save(); room(); scrollTo(0,0); }
@@ -103,7 +107,7 @@ function openLock(k){
     const hit=Safe.open(L.id,v,L.sealed); if(!hit){ const trap=L.traps&&Safe.open(L.id+'-trap',v,L.traps); if(trap) return wrong(fb,trap,k);
       if(L.slots){ const c=[...v].filter((x,i)=>Safe.tag(L.id+i,x)===L.slots[i]).length; return wrong(fb,`${c} out of ${L.slots.length} right. ${c>=L.slots.length-2?'I’m getting nervous.':'I’m not worried at all.'}`,k); }
       return wrong(fb,pick(MACK),k); }
-    st.solved[k]=hit; delete st.draft[k]; save(); const line=pick(YAY), done=placeDone(R.places[st.place]); room(line); Sound.play(done?'door':'ok'); confetti(24);
+    st.solved[k]=hit; delete st.draft[k]; save(); report(); const line=pick(YAY), done=placeDone(R.places[st.place]); room(line); Sound.play(done?'door':'ok'); confetti(24);
     shell(L.name,'#5BD63A',`<div class="won"><span class="tile on">${hit.key}</span><p><b>Unlocked! You got the letter ${hit.key}.</b><br>${esc(hit.why)}</p></div>${mack(line)}<button class="btn go" data-back>${done?'See what opened':'Keep looking'}</button>`); const b=dlg.querySelector('[data-back]'); b.onclick=()=>dlg.close(); b.focus(); };
   ctl.querySelector('[data-try]').onclick=go; const i=ctl.querySelector('input'); if(i) i.onkeydown=e=>{ if(e.key==='Enter') go(); };
   if(PV) return teach(k,L); hints(k,L.hints);
@@ -122,13 +126,13 @@ function openDoor(){
   if(PV) dlg.querySelector('.db').insertAdjacentHTML('beforeend',`<div class="tkey"><b>Answer</b><p>${esc(PV.key.door)}</p></div>`);
   const i=dlg.querySelector('input'), fb=dlg.querySelector('.fb');
   i.oninput=()=>{ const left=i.value.toUpperCase().split(''); dlg.querySelectorAll('.tray .tile').forEach(t=>{ const p=left.indexOf(t.textContent); t.classList.toggle('used',p>=0); if(p>=0) left.splice(p,1); }); };
-  const go=()=>{ if(!i.value.trim()) return; if(!Safe.open(R.final.id,i.value,R.final.sealed)) return wrong(fb,(st.wrong.door||0)<2?'The time machine burps and does nothing. Use every letter once.':'Fine, a clue. People wear square hats that day, and then they throw them.','door'); st.end=Date.now(); save(); dlg.close(); Sound.play('win'); end(true); scrollTo(0,0); };
+  const go=()=>{ if(!i.value.trim()) return; if(!Safe.open(R.final.id,i.value,R.final.sealed)) return wrong(fb,(st.wrong.door||0)<2?'The time machine burps and does nothing. Use every letter once.':'Fine, a clue. People wear square hats that day, and then they throw them.','door'); st.end=Date.now(); save(); report(); dlg.close(); Sound.play('win'); end(true); scrollTo(0,0); };
   dlg.querySelector('[data-try]').onclick=go; i.onkeydown=e=>{ if(e.key==='Enter') go(); }; i.focus();
 }
 function end(party){
   clearInterval(timer); const left=st.mins*60-elapsed();
-  app.innerHTML=`<div class="end"><img src="ms-mack.png" alt="Ms. Mack"><h1>You made it to the future!</h1><p>This certifies that</p><p class="d team-n">${esc(st.team)}</p><p>escaped advisory and landed safely at graduation. ${!st.mins?'':left>=0?`They had ${clock(left)} left. Ms. Mack says she let them win. She did not.`:`They were ${clock(left)} late. Ms. Mack held the time machine for them.`}</p><div class="stats"><div><b>${clock(elapsed())}</b>total time</div><div><b>${used()}</b>hint${used()===1?'':'s'}</div><div><b>${wrongs()}</b>wrong ${wrongs()===1?'try':'tries'}</div></div><p>${new Date(st.end).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})}. Show this screen to your teacher.</p><button class="btn alt">Play again</button></div>`;
-  app.querySelector('.btn').onclick=()=>{ st=null; wipe(); start(); };
+  app.innerHTML=`<div class="end"><img src="ms-mack.png" alt="Ms. Mack"><h1>You made it to the future!</h1><p>This certifies that</p><p class="d team-n">${esc(st.team)}</p><p>escaped advisory and landed safely at graduation. ${!st.mins?'':left>=0?`They had ${clock(left)} left. Ms. Mack says she let them win. She did not.`:`They were ${clock(left)} late. Ms. Mack held the time machine for them.`}</p><div class="stats"><div><b>${clock(elapsed())}</b>total time</div><div><b>${used()}</b>hint${used()===1?'':'s'}</div><div><b>${wrongs()}</b>wrong ${wrongs()===1?'try':'tries'}</div><div><b>${st.left||0}</b>${st.left===1?'time':'times'} off the tab</div></div><p>${new Date(st.end).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})}. Show this screen to your teacher.</p>${Board.on?'<a class="btn go" href="#leaderboard">See how other advisories did</a> ':''}<button class="btn alt">Play again</button></div>`;
+  app.querySelector('.end .btn.alt').onclick=()=>{ st=null; wipe(); start(); };
   if(party) confetti(80);
 }
 function confetti(n){ const c=document.createElement('div'), cs=['#FF4F9A','#2BD4D9','#7A4DFF','#5BD63A','#FF7A1A']; c.className='conf'; c.innerHTML=Array.from({length:n},(_,i)=>`<i style="left:${Math.random()*100}%;background:${cs[i%5]};animation-delay:${Math.random()*(n>50?1.4:.4)}s"></i>`).join(''); (dlg.open?dlg:document.body).append(c); setTimeout(()=>c.remove(),5200); }
@@ -136,7 +140,7 @@ function confetti(n){ const c=document.createElement('div'), cs=['#FF4F9A','#2BD
 function teach(k,L){ const t=PV.key[k];
   dlg.querySelector('.hints').innerHTML=`<div class="tkey"><b>Answer</b><p>${esc(t.a).replace(/\n/g,'<br>')}</p><b>Why</b><p>${esc(t.why)}</p><b>Letter</b><p>${t.key}</p><b>Hints students can buy</b><ol>${L.hints.map(h=>`<li>${esc(h)}</li>`).join('')}</ol></div>`; }
 function preview(){
-  const steps=[['Start screen']]; R.places.forEach((p,i)=>{ steps.push([p.name,i]); if(!i) steps.push([R.note.name,i,'note']); p.locks.forEach(k=>steps.push([R.locks.find(l=>l.id===k).name,i,k])); }); steps.push([R.places[R.places.length-1].next,R.places.length-1,'door'],['Ending']);
+  const steps=[['Start screen']]; R.places.forEach((p,i)=>{ steps.push([p.name,i]); if(!i) steps.push([R.note.name,i,'note']); p.locks.forEach(k=>steps.push([R.locks.find(l=>l.id===k).name,i,k])); }); steps.push([R.places[R.places.length-1].next,R.places.length-1,'door'],['Ending'],['Leaderboard']);
   const bar=document.createElement('div'); bar.className='pvbar'; bar.innerHTML=`<b>Teacher preview</b><button class="btn alt" data-b>Back</button><select aria-label="Jump to a screen">${steps.map((x,i)=>`<option value="${i}">${i+1} of ${steps.length}: ${esc(x[0])}</option>`).join('')}</select><button class="btn go" data-n>Next</button>`;
   document.body.append(bar); document.body.classList.add('pv');
   PV.steps=steps;
@@ -145,9 +149,24 @@ function preview(){
     if(!i){ st=null; return start(); }
     const done={}; steps.slice(0,i).forEach(x=>{ const t=x[2]&&PV.key[x[2]]; if(t&&t.key) done[x[2]]=t; });
     st={team:'Teacher preview',mins:R.minutes,place:steps[i][1]||0,t0:Date.now(),solved:done,hints:{},wrong:{},draft:{}};
-    if(i===steps.length-1){ st.end=Date.now(); return end(true); }
+    if(i===steps.length-1){ clearInterval(timer); return Board.show(app,null,true); }
+    if(i===steps.length-2){ st.end=Date.now(); return end(true); }
     room(); if(steps[i][2]) openLock(steps[i][2]); };
   back.onclick=()=>PV.show(PV.i-1); next.onclick=()=>PV.show(PV.i+1); sel.onchange=()=>PV.show(+sel.value); PV.show(0);
 }
-if(PV) preview(); else if(st&&st.end) end(); else if(st&&st.t0) room('Back already? Good. The clock never stopped.'); else start();
+/* Counts every time a team leaves the game's tab. Less than 3 seconds away, or a page reload, doesn't count. */
+function leave(){ if(PV||!st||!st.t0||st.end||st.gone) return; st.gone=Date.now(); st.left=(st.left||0)+1; save(); report(); }
+function back(){
+  if(PV||!st||!st.gone) return; const secs=Math.round((Date.now()-st.gone)/1000); st.gone=0;
+  if(secs<3) st.left--; else st.away=(st.away||0)+secs; save(); report(); if(secs<3) return;
+  const d=document.createElement('div'); d.className='caught'; d.setAttribute('role','status');
+  d.innerHTML=mack(`I saw that. You left for ${secs<60?secs+' seconds':clock(secs)+' minutes'}. ${st.left===1?'That’s one time.':`That’s ${st.left} times now.`} I’m keeping count.`);
+  (dlg.open?dlg:document.body).append(d); Sound.play('no'); setTimeout(()=>d.remove(),7000);
+}
+function home(){
+  Board.stop(); if(dlg.open) dlg.close();
+  if(location.hash==='#leaderboard'){ clearInterval(timer); scrollTo(0,0); return Board.show(app,()=>{ location.hash=''; }); }
+  if(st&&st.end) end(); else if(st&&st.t0) room('Back already? Good. The clock never stopped.'); else start();
+}
+if(PV) preview(); else { addEventListener('hashchange',home); document.addEventListener('visibilitychange',()=>document.hidden?leave():back()); if(st&&st.t0) report(); home(); back(); }
 })();
