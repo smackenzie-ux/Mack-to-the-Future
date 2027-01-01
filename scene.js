@@ -11,9 +11,12 @@ window.SCENES=(function(){
   // phone caddy
   g=r(236,96,124,146,'#FF4F9A'); for(let y=0;y<2;y++)for(let x=0;x<3;x++){ const px=248+x*36,py=112+y*64; g+=r(px+3,py-6,22,38,['#23104A','#7A4DFF','#fff','#5BD63A','#FF7A1A','#23104A'][y*3+x],4,'stroke-width="3"')+r(px-1,py+14,30,34,'#FFB8D9',3,'stroke-width="3"'); }
   O.phones=hot('phones',g,360,100);
-  // element poster
-  g=r(388,84,124,132,'#fff'); const cs=['#5BD63A','#FFD93B','#2F6BFF','#FF7A1A','#FF4F9A']; for(let y=0;y<4;y++)for(let x=0;x<5;x++) if(!(y===0&&x>0&&x<4)) g+=r(398+x*21,121+y*22,19,20,cs[(x+y)%5],2,'stroke-width="2"');
-  g+=`<text x="450" y="111">ELEMENTS</text>`;
+  // flag poster
+  g=r(388,84,124,132,'#fff')+`<text x="450" y="111">FLAGS</text>`;
+  [['#fff','<circle cx="16" cy="11" r="6" fill="#BC002D"/>'],['#009B3A','<path d="M0 0l32 22M32 0L0 22" stroke="#FED100" stroke-width="5"/>'],['#DA291C','<path d="M16 5v12M10 11h12" stroke="#fff" stroke-width="4"/>'],
+   ['#2F6BFF','<path d="M0 7h32M0 15h32" stroke="#fff" stroke-width="4"/>'],['#FFD93B','<path d="M0 0h11v22H0z" fill="#23104A"/><path d="M21 0h11v22H21z" fill="#E5383B"/>'],['#FF7A1A','<path d="M0 11h32" stroke="#fff" stroke-width="8"/>'],
+   ['#5BD63A','<circle cx="16" cy="11" r="6" fill="#FFD93B"/>'],['#E5383B','<path d="M0 0l14 11L0 22z" fill="#FFD93B"/>'],['#7A4DFF','<path d="M11 0v22M0 11h32" stroke="#fff" stroke-width="4"/>']]
+   .forEach(([f,e],i)=>{ g+=`<g transform="translate(${397+(i%3)*37} ${121+Math.floor(i/3)*30})"><g stroke="none">${r(0,0,32,22,f,0)}${e}</g>${r(0,0,32,22,'none',2,'stroke-width="2.5"')}</g>`; });
   O.poster=hot('poster',g,512,90);
   // bookshelf
   g=r(232,268,136,170,'#B0561F'); [[278,['#FF4F9A','#FFD93B','#2F6BFF','#5BD63A','#fff','#7A4DFF']],[354,['#5BD63A','#FF7A1A','#fff','#00A2E0','#FFD93B','#FF4F9A']]].forEach(([y,c])=>{ g+=r(242,y,116,68,'#6E2F0C',2); c.forEach((f,i)=>{ const h=48+(i*7)%16; g+=r(245+i*18,y+68-h,17,h,f,2,'stroke-width="3"'); }); });

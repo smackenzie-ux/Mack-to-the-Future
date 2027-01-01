@@ -1,5 +1,5 @@
 (function(){
-const R=window.ROOM, KEY='mack-to-the-future-v7', app=document.getElementById('app'), dlg=document.getElementById('dlg');
+const R=window.ROOM, KEY='mack-to-the-future-v8', app=document.getElementById('app'), dlg=document.getElementById('dlg');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const MACK=['Nope! I can hear you guessing.','How dare you?','0 points. The lock and I both say no.','So close. Actually, I have no idea if that was close.','Not it. Touch grass and retry.','That’s what the last group said. They’re still in here.'];
 const YAY=['You cooked!','Locked in!','Ate and left no crumbs!','Main character energy!','You’re off the charts!','Okay, that was a good one.','I should have made these harder.'];
@@ -68,7 +68,6 @@ function prop(p){
   if(!p) return '';
   if(p.kind==='emoji') return `<div class="prop emo">${p.rows.map(r=>`<span>${r[0]}</span><span>${esc(r[1])}</span>`).join('')}</div>`;
   if(p.kind==='list') return `<div class="prop"><ol ${p.letters?'type="A"':''}>${p.items.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></div>`;
-  if(p.kind==='elements') return `<div class="prop"><ol>${p.clues.map(x=>`<li>${esc(x)}</li>`).join('')}</ol><div class="els">${p.tiles.map(t=>`<div class="el"><small>${t[2]}</small><b>${t[0]}</b><small>${t[1]}</small></div>`).join('')}</div></div>`;
   if(p.kind==='receipts') return `<div class="prop slips">${p.slips.map(s=>`<div class="slip">${esc(s[0])}<b>${esc(s[1])}</b></div>`).join('')}<div class="slip o"><strong>${esc(p.order[0])}</strong><br>${esc(p.order[1])}<br>${esc(p.order[2])}</div></div>`;
   if(p.kind==='chat') return `<div class="prop"><div class="txts">${p.texts.map(t=>`<div class="txt">${esc(t)}</div>`).join('')}</div><div class="shelf">${p.books.map(b=>`<div class="bk"><span>${esc(b[0])}</span><b>${b[1]}</b></div>`).join('')}</div></div>`;
   return '';
@@ -82,7 +81,7 @@ const controls={
       box.querySelectorAll('.mv').forEach(b=>b.onclick=()=>{ const i=+b.dataset.i,d=+b.dataset.d,j=i+d; [a[i],a[j]]=[a[j],a[i]]; st.draft[L.id]=a; save(); draw([j,d]); }); if(f){ const b=box.querySelector(`[data-i="${f[0]}"][data-d="${f[1]}"]`); (b.disabled?box.querySelector(`[data-i="${f[0]}"][data-d="${-f[1]}"]`):b).focus(); } }; draw(); return ()=>a.join(''); },
   switches(el,L){ const a=st.draft[L.id]||L.items.map(()=>0); el.innerHTML=`<div class="rows">${L.items.map((t,i)=>`<div class="row"><span id="s${i}">${esc(t)}</span><button class="sw" role="switch" aria-checked="${!!a[i]}" aria-labelledby="s${i}">${a[i]?'ON':'OFF'}</button></div>`).join('')}</div><div class="act"><button class="btn go" data-try>${esc(L.submit)}</button></div>`;
     el.querySelectorAll('.sw').forEach((b,i)=>b.onclick=()=>{ a[i]=a[i]?0:1; b.setAttribute('aria-checked',!!a[i]); b.textContent=a[i]?'ON':'OFF'; st.draft[L.id]=a; save(); }); return ()=>a.join(''); },
-  match(el,L){ const a=st.draft[L.id]||L.items.map(()=>''); el.innerHTML=`<div class="rows">${L.items.map((t,i)=>`<div class="row m"><span>${esc(t)}</span><select aria-label="Answer for line ${i+1}"><option value="">Choose…</option>${L.choices.map((c,j)=>`<option value="${j}" ${String(a[i])===String(j)?'selected':''}>${c}</option>`).join('')}</select></div>`).join('')}</div><div class="act"><button class="btn go" data-try>${esc(L.submit)}</button></div>`;
+  match(el,L){ const a=st.draft[L.id]||L.items.map(()=>''); el.innerHTML=`<div class="rows">${L.items.map((t,i)=>`<div class="row m">${L.flags?`<span class="flag" role="img" aria-label="${esc(t)}">${L.flags[i]}</span>`:`<span>${esc(t)}</span>`}<select aria-label="${L.flags?'Country for flag':'Answer for line'} ${i+1}"><option value="">Choose…</option>${L.choices.map((c,j)=>`<option value="${j}" ${String(a[i])===String(j)?'selected':''}>${c}</option>`).join('')}</select></div>`).join('')}</div><div class="act"><button class="btn go" data-try>${esc(L.submit)}</button></div>`;
     el.querySelectorAll('select').forEach((s,i)=>s.onchange=()=>{ a[i]=s.value; st.draft[L.id]=a; save(); }); return ()=>a.every(x=>x!=='')?a.join(''):''; }
 };
 

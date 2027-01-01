@@ -1,6 +1,6 @@
 # Mack to the Future
 
-A 35-minute digital escape room for 10th grade advisory. Ms. Mack has decided that advisory lasts forever, and the only way out is the time machine in her secret lab. Teams get through three places (classroom, hallway, secret lab), open 13 locks (pop culture, Formula 1, world events and leaders, Dubai and the UAE, animals, biology, chemistry, algebra, English 10 and modern world history), and use the 13 letters to set the time machine.
+A 35-minute digital escape room for 10th grade advisory. Ms. Mack has decided that advisory lasts forever, and the only way out is the time machine in her secret lab. Teams get through three places (classroom, hallway, secret lab), open 13 locks (pop culture, Formula 1, world events and leaders, Dubai and the UAE, animals, biology, world flags, algebra, English 10 and modern world history), and use the 13 letters to set the time machine.
 
 - Works on laptops, Chromebooks and phones. No sign-in.
 - Progress is saved in the browser on that device only. If the leaderboard is on, the team name, locks opened, tries, hints, time, and how often the team left the tab go to Ms. Mack's Google Sheet. No student names are asked for.
