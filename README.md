@@ -4,7 +4,7 @@ A 35-minute digital escape room for 10th grade advisory. Ms. Mack has decided th
 
 - Works on laptops, Chromebooks and phones. No sign-in.
 - Progress is saved in the browser on that device only. If the leaderboard is on, the team name, locks opened, tries, hints, time, and how often the team left the tab go to Ms. Mack's Google Sheet. No student names are asked for.
-- Each lock has two hints, and each hint costs 30 seconds.
+- Each lock has two hints, and each hint costs 30 seconds. After 3 wrong tries on a lock, the next hint is free.
 - Teams pick a time limit on the first screen: 20, 30, 35 or 40 minutes, or none. It starts on 35.
 - Teams are named with the advisor's last name and a group number from 1 to 4, like Rahim1.
 - The advisory leaderboard is at `#leaderboard` on the same link. It turns on when `SHEET_URL` in `index.html` has a Google Sheet web app address.

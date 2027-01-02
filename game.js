@@ -1,4 +1,5 @@
 (function(){
+const FREE_AFTER=3; // wrong tries on one lock before the next hint is free
 const R=window.ROOM, KEY='mack-to-the-future-v8', app=document.getElementById('app'), dlg=document.getElementById('dlg');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const MACK=['Nope! I can hear you guessing.','How dare you?','0 points. The lock and I both say no.','So close. Actually, I have no idea if that was close.','Not it. Touch grass and retry.','That’s what the last group said. They’re still in here.'];
@@ -11,6 +12,7 @@ function load(){ try{ return JSON.parse(localStorage.getItem(KEY)); }catch(e){ r
 function report(){ if(!PV&&st) Board.sync({team:st.team,locks:Object.keys(st.solved).length,hints:used(),wrong:wrongs(),left:st.left||0,away:st.away||0,escaped:!!st.end,secs:Math.round(elapsed())}); }
 function wipe(){ if(PV) return; try{ localStorage.removeItem(KEY); }catch(e){} }
 function save(){ if(PV) return; try{ localStorage.setItem(KEY,JSON.stringify(st)); }catch(e){} }
+const shown=k=>(st.hints[k]||0)+((st.free||{})[k]||0);
 const used=()=>Object.values(st.hints).reduce((a,b)=>a+b,0);
 const elapsed=()=>((st.end||Date.now())-st.t0)/1000+used()*R.hintCost;
 const wrongs=()=>Object.values(st.wrong).reduce((a,b)=>a+b,0);
@@ -27,7 +29,7 @@ function start(){
   clearInterval(timer);
   app.innerHTML=`<div class="intro"><div class="copy"><h1>Mack to <span>the Future</span></h1>
    <p>Ms. Mack has decided that advisory lasts forever. Your only way out is the time machine hidden in her secret lab. Find it, and take it to your future before she catches you.</p>
-   <ul><li>Split your advisory into 4 groups. Your team name is your advisor’s last name plus your group number. In Mr. Rahim’s advisory, group 1 is <b>Rahim1</b> and group 2 is <b>Rahim2</b>.</li>${Board.on?'<li>Every lock you open earns points for your advisory on the leaderboard. You’ll see how everyone did when you escape.</li>':''}<li>Get through three places. Open every lock in one to reach the next.</li><li>Look at everything. Some clues are for a lock somewhere else, so keep scrap paper handy.</li><li>Each lock gives you a letter. The letters set the time machine.</li><li>Every hint costs ${R.hintCost} seconds.</li><li><b>Stay on this tab.</b> The game counts every time you leave it, and Ms. Mack can see the count.</li></ul>
+   <ul><li>Split your advisory into 4 groups. Your team name is your advisor’s last name plus your group number. In Mr. Rahim’s advisory, group 1 is <b>Rahim1</b> and group 2 is <b>Rahim2</b>.</li>${Board.on?'<li>Every lock you open earns points for your advisory on the leaderboard. You’ll see how everyone did when you escape.</li>':''}<li>Get through three places. Open every lock in one to reach the next.</li><li>Look at everything. Some clues are for a lock somewhere else, so keep scrap paper handy.</li><li>Each lock gives you a letter. The letters set the time machine.</li><li>Every hint costs ${R.hintCost} seconds. After ${FREE_AFTER} wrong tries on a lock, you get one free.</li><li><b>Stay on this tab.</b> The game counts every time you leave it, and Ms. Mack can see the count.</li></ul>
    <form class="team"><label>Team name<input type="text" id="team" maxlength="28" autocomplete="off" placeholder="Rahim1" autocapitalize="words" spellcheck="false" aria-describedby="terr"></label><label class="lim">Time limit<select id="mins">${[20,30,35,40].map(m=>`<option value="${m}" ${m===R.minutes?'selected':''}>${m} minutes</option>`).join('')}<option value="0">No limit</option></select></label><button class="btn big go">Start the clock</button><p class="terr" id="terr" role="alert"></p></form></div>
    <div class="portrait"><img src="ms-mack.png" alt="Ms. Mack, smiling"><div class="sign">Advisory is forever</div></div></div>`;
   let asked=''; app.querySelector('form').onsubmit=async e=>{ e.preventDefault(); if(PV) return PV.show(1);
@@ -91,7 +93,8 @@ function shell(title,color,body){
   dlg.querySelector('.x').onclick=()=>dlg.close(); if(!dlg.open){ if(PV) dlg.show(); else dlg.showModal(); } dlg.scrollTop=0;
 }
 dlg.addEventListener('click',e=>{ if(e.target===dlg) dlg.close(); });
-function wrong(fb,text,k){ if(k){ st.wrong[k]=(st.wrong[k]||0)+1; save(); } Sound.play('no'); fb.className='fb no'; fb.innerHTML=mack(text); fb.classList.remove('shake'); void fb.offsetWidth; fb.classList.add('shake'); fb.scrollIntoView({block:'nearest'}); }
+function wrong(fb,text,k){ if(k){ st.wrong[k]=(st.wrong[k]||0)+1; save(); } Sound.play('no'); fb.className='fb no'; fb.innerHTML=mack(text); fb.classList.remove('shake'); void fb.offsetWidth; fb.classList.add('shake'); fb.scrollIntoView({block:'nearest'});
+  const L=!PV&&R.locks.find(l=>l.id===k); if(L&&st.wrong[k]===FREE_AFTER&&shown(k)<L.hints.length){ (st.free=st.free||{})[k]=1; save(); hints(k,L.hints,true); dlg.querySelector('.hints').scrollIntoView({block:'nearest'}); } }
 
 function openLock(k){
   if(PV&&PV.steps[PV.i][2]!==k){ // in the preview, every click moves the preview along, and no door is locked
@@ -111,17 +114,17 @@ function openLock(k){
   ctl.querySelector('[data-try]').onclick=go; const i=ctl.querySelector('input'); if(i) i.onkeydown=e=>{ if(e.key==='Enter') go(); };
   if(PV) return teach(k,L); hints(k,L.hints);
 }
-function hints(k,list){
-  const box=dlg.querySelector('.hints'), n=st.hints[k]||0;
-  box.innerHTML=list.slice(0,n).map(h=>`<p class="hint">${esc(h)}</p>`).join('')+(n<list.length?`<button class="link">${n?'Get the big hint':'Get a hint'} (costs ${R.hintCost} seconds)</button>`:'');
-  const b=box.querySelector('button'); if(b) b.onclick=()=>{ st.hints[k]=n+1; save(); app.querySelector('.hint-n').textContent=`${used()} hint${used()===1?'':'s'} used`; tick(); hints(k,list); };
+function hints(k,list,free){
+  const box=dlg.querySelector('.hints'), n=shown(k);
+  box.innerHTML=list.slice(0,n).map((h,i)=>`<p class="hint">${free&&i===n-1?'<b>This one’s free.</b> ':''}${esc(h)}</p>`).join('')+(n<list.length?`<button class="link">${n?'Get the big hint':'Get a hint'} (costs ${R.hintCost} seconds)</button>`:'');
+  const b=box.querySelector('button'); if(b) b.onclick=()=>{ st.hints[k]=(st.hints[k]||0)+1; save(); app.querySelector('.hint-n').textContent=`${used()} hint${used()===1?'':'s'} used`; tick(); hints(k,list); };
 }
 function openDoor(){
   const P=R.places[st.place], left=P.locks.filter(k=>!st.solved[k]).length;
   if(left) return shell(P.next,'#FF7A1A',`${mack('Absolutely not.')}<p>It won’t open until every lock in here does. You have ${left} left.</p>`);
   if(st.place<R.places.length-1){ Sound.play('door'); return travel(st.place+1); }
   const letters=R.locks.map(l=>st.solved[l.id].key).sort((a,b)=>'TYINAOUDGR'.indexOf(a)-'TYINAOUDGR'.indexOf(b));
-  shell(P.next,'#7A4DFF',`<p>The time machine hums. The screen says: <b>ENTER DESTINATION</b>.</p><p class="task">Use every letter once to spell two words. The first has ten letters and the second has three. It’s in your future, and even Ms. Mack can’t keep you once it comes.</p><div class="tray" style="margin-bottom:0">${letters.map(x=>`<span class="tile on">${x}</span>`).join('')}</div><div class="act"><input type="text" aria-label="Destination" placeholder="Two words" autocomplete="off" spellcheck="false"><button class="btn go" data-try>Go to the future</button></div><div class="fb" aria-live="polite"></div>`);
+  shell(P.next,'#7A4DFF',`<p>The time machine hums. The screen says: <b>ENTER DESTINATION</b>.</p><p class="task">Use every letter once to spell two words. The first has ten letters and the second has three. It’s in your future, and even Ms. Mack can’t keep you once it comes.</p><p class="blanks" role="img" aria-label="The first word starts with G. The second word starts with D."><span>G${' _'.repeat(9)}</span><span>D${' _'.repeat(2)}</span></p><div class="tray" style="margin-bottom:0">${letters.map(x=>`<span class="tile on">${x}</span>`).join('')}</div><div class="act"><input type="text" aria-label="Destination" placeholder="Two words" autocomplete="off" spellcheck="false"><button class="btn go" data-try>Go to the future</button></div><div class="fb" aria-live="polite"></div>`);
   if(PV) dlg.querySelector('.db').insertAdjacentHTML('beforeend',`<div class="tkey"><b>Answer</b><p>${esc(PV.key.door)}</p></div>`);
   const i=dlg.querySelector('input'), fb=dlg.querySelector('.fb');
   i.oninput=()=>{ const left=i.value.toUpperCase().split(''); dlg.querySelectorAll('.tray .tile').forEach(t=>{ const p=left.indexOf(t.textContent); t.classList.toggle('used',p>=0); if(p>=0) left.splice(p,1); }); };
